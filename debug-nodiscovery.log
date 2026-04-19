@@ -1,0 +1,2112 @@
+2026-04-19T05:43:19.549Z vite:config config file loaded in 150.22ms
+[2m1:43:19 AM[22m [33m[1m[vite][22m[39m [33mwarning: `esbuild` option was specified by "vite:react-babel" plugin. This option is deprecated, please use `oxc` instead.[39m
+`optimizeDeps.rollupOptions` / `ssr.optimizeDeps.rollupOptions` is deprecated. Use `optimizeDeps.rolldownOptions` instead. Note that this option may be set by a plugin. Set VITE_DEPRECATION_TRACE=1 to see where it is called.
+2026-04-19T05:43:19.563Z vite:env loading env files: [
+  'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/.env',
+  'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/.env.local',
+  'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/.env.development',
+  'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/.env.development.local'
+]
+2026-04-19T05:43:19.563Z vite:env env files loaded in 0.84ms
+2026-04-19T05:43:19.564Z vite:env using resolved env: { VITE_NO_DISCOVERY: '1' }
+[vite:react-babel] We recommend switching to `@vitejs/plugin-react-oxc` for improved performance. More information at https://vite.dev/rolldown
+2026-04-19T05:43:19.588Z vite:config using resolved config: {
+  plugins: [
+    'vite:optimized-deps',
+    'vite:watch-package-data',
+    'vite:pre-alias',
+    'alias',
+    'vite:react-babel',
+    'vite:react-refresh',
+    'vite:modulepreload-polyfill',
+    'vite:resolve-dev',
+    'vite:resolve-builtin:get-environment',
+    'vite:resolve-builtin',
+    'vite:html-inline-proxy',
+    'vite:css',
+    'builtin:oxc-runtime',
+    'vite:oxc',
+    'builtin:vite-json',
+    'vite:wasm-helper',
+    'vite:worker',
+    'vite:asset',
+    'vite:forward-console',
+    'builtin:vite-wasm-fallback',
+    'vite:define',
+    'vite:css-post',
+    'vite:worker-import-meta-url',
+    'vite:asset-import-meta-url',
+    'vite:dynamic-import-vars',
+    'vite:import-glob',
+    'vite:client-inject',
+    'vite:css-analysis',
+    'vite:import-analysis'
+  ],
+  optimizeDeps: {
+    include: [
+      '@base-ui/react',
+      '@base-ui/react/accordion',
+      '@base-ui/react/alert-dialog',
+      '@base-ui/react/avatar',
+      '@base-ui/react/button',
+      '@base-ui/react/checkbox',
+      '@base-ui/react/collapsible',
+      '@base-ui/react/context-menu',
+      '@base-ui/react/dialog',
+      '@base-ui/react/direction-provider',
+      '@base-ui/react/input',
+      '@base-ui/react/menu',
+      '@base-ui/react/merge-props',
+      '@base-ui/react/scroll-area',
+      '@base-ui/react/select',
+      '@base-ui/react/separator',
+      '@base-ui/react/switch',
+      '@base-ui/react/tabs',
+      '@base-ui/react/tooltip',
+      '@base-ui/react/use-render',
+      '@sentry/react',
+      'class-variance-authority',
+      'clsx',
+      'date-fns',
+      'embla-carousel-react',
+      'input-otp',
+      'lucide-react',
+      'next-themes',
+      'react',
+      'react-day-picker',
+      'react-dom',
+      'react-dom/client',
+      'react-json-view-lite',
+      'react-resizable-panels',
+      'react-router',
+      'react/jsx-dev-runtime',
+      'react/jsx-runtime',
+      'recharts',
+      'sonner',
+      'tailwind-merge',
+      'vaul',
+      'react',
+      'react-dom',
+      'react/jsx-dev-runtime',
+      'react/jsx-runtime'
+    ],
+    exclude: [],
+    needsInterop: [],
+    rolldownOptions: {
+      jsx: { mode: 'automatic' },
+      resolve: { symlinks: true },
+      output: { topLevelVar: true }
+    },
+    extensions: [],
+    disabled: undefined,
+    holdUntilCrawlEnd: true,
+    force: false,
+    ignoreOutdatedRequests: false,
+    noDiscovery: true,
+    rollupOptions: [Getter/Setter],
+    esbuildOptions: { preserveSymlinks: false }
+  },
+  server: {
+    port: 5199,
+    strictPort: false,
+    host: undefined,
+    allowedHosts: [],
+    https: undefined,
+    open: false,
+    proxy: undefined,
+    cors: {
+      origin: /^https?:\/\/(?:(?:[^:]+\.)?localhost|127\.0\.0\.1|\[::1\])(?::\d+)?$/
+    },
+    headers: {},
+    warmup: { clientFiles: [], ssrFiles: [] },
+    middlewareMode: false,
+    fs: {
+      strict: true,
+      deny: [ '.env', '.env.*', '*.{crt,pem}', '**/.git/**' ],
+      allow: [ 'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro' ]
+    },
+    preTransformRequests: true,
+    perEnvironmentStartEndDuringDev: false,
+    perEnvironmentWatchChangeDuringDev: false,
+    forwardConsole: {
+      enabled: true,
+      unhandledErrors: true,
+      logLevels: [ 'error', 'warn' ]
+    },
+    sourcemapIgnoreList: [Function: isInNodeModules]
+  },
+  experimental: {
+    importGlobRestoreExtension: false,
+    renderBuiltUrl: undefined,
+    hmrPartialAccept: false,
+    bundledDev: false
+  },
+  build: {
+    target: [ 'chrome111', 'edge111', 'firefox114', 'safari16.4', 'ios16.4' ],
+    polyfillModulePreload: true,
+    modulePreload: { polyfill: true },
+    outDir: 'dist',
+    assetsDir: 'assets',
+    assetsInlineLimit: 4096,
+    sourcemap: false,
+    terserOptions: {},
+    rolldownOptions: { platform: 'node', onwarn: [Function: onwarn] },
+    commonjsOptions: { include: [ /node_modules/ ], extensions: [ '.js', '.cjs' ] },
+    dynamicImportVarsOptions: { exclude: [ /node_modules/ ] },
+    write: true,
+    emptyOutDir: null,
+    copyPublicDir: true,
+    license: false,
+    manifest: false,
+    lib: false,
+    ssrManifest: false,
+    ssrEmitAssets: false,
+    reportCompressedSize: true,
+    chunkSizeWarningLimit: 500,
+    watch: null,
+    cssCodeSplit: true,
+    minify: 'oxc',
+    rollupOptions: { platform: 'node', onwarn: [Function: onwarn] },
+    ssr: false,
+    emitAssets: false,
+    createEnvironment: [Function: createEnvironment],
+    cssTarget: [ 'chrome111', 'edge111', 'firefox114', 'safari16.4', 'ios16.4' ],
+    cssMinify: true
+  },
+  worker: {
+    format: 'iife',
+    plugins: '() => plugins',
+    rollupOptions: {},
+    rolldownOptions: {}
+  },
+  esbuild: {
+    jsxDev: true,
+    charset: 'utf8',
+    legalComments: 'none',
+    jsx: 'automatic',
+    jsxImportSource: undefined
+  },
+  resolve: {
+    externalConditions: [ 'node', 'module-sync' ],
+    extensions: [
+      '.mjs',  '.js',
+      '.mts',  '.ts',
+      '.jsx',  '.tsx',
+      '.json'
+    ],
+    dedupe: [ 'react', 'react-dom' ],
+    noExternal: [],
+    external: [],
+    preserveSymlinks: false,
+    tsconfigPaths: false,
+    alias: [
+      {
+        find: /^\/?@vite\/env/,
+        replacement: '/@fs/C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/vite@8.0.8/node_modules/vite/dist/client/env.mjs'
+      },
+      {
+        find: /^\/?@vite\/client/,
+        replacement: '/@fs/C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/vite@8.0.8/node_modules/vite/dist/client/client.mjs'
+      }
+    ],
+    mainFields: [ 'browser', 'module', 'jsnext:main', 'jsnext' ],
+    conditions: [ 'module', 'browser', 'development|production' ],
+    builtins: []
+  },
+  environments: {
+    client: {
+      define: undefined,
+      resolve: {
+        externalConditions: [ 'node', 'module-sync' ],
+        extensions: [
+          '.mjs',  '.js',
+          '.mts',  '.ts',
+          '.jsx',  '.tsx',
+          '.json'
+        ],
+        dedupe: [ 'react', 'react-dom' ],
+        noExternal: [],
+        external: [],
+        preserveSymlinks: false,
+        tsconfigPaths: false,
+        alias: [
+          {
+            find: /^\/?@vite\/env/,
+            replacement: '/@fs/C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/vite@8.0.8/node_modules/vite/dist/client/env.mjs'
+          },
+          {
+            find: /^\/?@vite\/client/,
+            replacement: '/@fs/C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/vite@8.0.8/node_modules/vite/dist/client/client.mjs'
+          }
+        ],
+        mainFields: [ 'browser', 'module', 'jsnext:main', 'jsnext' ],
+        conditions: [ 'module', 'browser', 'development|production' ],
+        builtins: []
+      },
+      keepProcessEnv: false,
+      consumer: 'client',
+      optimizeDeps: {
+        include: [
+          '@base-ui/react',
+          '@base-ui/react/accordion',
+          '@base-ui/react/alert-dialog',
+          '@base-ui/react/avatar',
+          '@base-ui/react/button',
+          '@base-ui/react/checkbox',
+          '@base-ui/react/collapsible',
+          '@base-ui/react/context-menu',
+          '@base-ui/react/dialog',
+          '@base-ui/react/direction-provider',
+          '@base-ui/react/input',
+          '@base-ui/react/menu',
+          '@base-ui/react/merge-props',
+          '@base-ui/react/scroll-area',
+          '@base-ui/react/select',
+          '@base-ui/react/separator',
+          '@base-ui/react/switch',
+          '@base-ui/react/tabs',
+          '@base-ui/react/tooltip',
+          '@base-ui/react/use-render',
+          '@sentry/react',
+          'class-variance-authority',
+          'clsx',
+          'date-fns',
+          'embla-carousel-react',
+          'input-otp',
+          'lucide-react',
+          'next-themes',
+          'react',
+          'react-day-picker',
+          'react-dom',
+          'react-dom/client',
+          'react-json-view-lite',
+          'react-resizable-panels',
+          'react-router',
+          'react/jsx-dev-runtime',
+          'react/jsx-runtime',
+          'recharts',
+          'sonner',
+          'tailwind-merge',
+          'vaul',
+          'react',
+          'react-dom',
+          'react/jsx-dev-runtime',
+          'react/jsx-runtime'
+        ],
+        exclude: [],
+        needsInterop: [],
+        rolldownOptions: {
+          jsx: { mode: 'automatic' },
+          resolve: { symlinks: true },
+          output: { topLevelVar: true }
+        },
+        extensions: [],
+        disabled: undefined,
+        holdUntilCrawlEnd: true,
+        force: false,
+        ignoreOutdatedRequests: false,
+        noDiscovery: true,
+        rollupOptions: [Getter/Setter],
+        esbuildOptions: { preserveSymlinks: false }
+      },
+      dev: {
+        warmup: [],
+        sourcemap: { js: true },
+        sourcemapIgnoreList: [Function: isInNodeModules],
+        preTransformRequests: true,
+        createEnvironment: [Function: defaultCreateClientDevEnvironment],
+        recoverable: true,
+        moduleRunnerTransform: false
+      },
+      build: {
+        target: [
+          'chrome111',
+          'edge111',
+          'firefox114',
+          'safari16.4',
+          'ios16.4'
+        ],
+        polyfillModulePreload: true,
+        modulePreload: { polyfill: true },
+        outDir: 'dist',
+        assetsDir: 'assets',
+        assetsInlineLimit: 4096,
+        sourcemap: false,
+        terserOptions: {},
+        rolldownOptions: { platform: 'browser', onwarn: [Function: onwarn] },
+        commonjsOptions: { include: [ /node_modules/ ], extensions: [ '.js', '.cjs' ] },
+        dynamicImportVarsOptions: { exclude: [ /node_modules/ ] },
+        write: true,
+        emptyOutDir: null,
+        copyPublicDir: true,
+        license: false,
+        manifest: false,
+        lib: false,
+        ssrManifest: false,
+        ssrEmitAssets: false,
+        reportCompressedSize: true,
+        chunkSizeWarningLimit: 500,
+        watch: null,
+        cssCodeSplit: true,
+        minify: 'oxc',
+        rollupOptions: { platform: 'browser', onwarn: [Function: onwarn] },
+        ssr: false,
+        emitAssets: true,
+        createEnvironment: [Function: createEnvironment],
+        cssTarget: [
+          'chrome111',
+          'edge111',
+          'firefox114',
+          'safari16.4',
+          'ios16.4'
+        ],
+        cssMinify: true
+      },
+      plugins: [
+        {
+          name: 'vite:optimized-deps',
+          applyToEnvironment: [Function: applyToEnvironment],
+          resolveId: [Function: resolveId],
+          load: [AsyncFunction: load]
+        },
+        {
+          name: 'vite:watch-package-data',
+          buildStart: [Function: buildStart],
+          buildEnd: [Function: buildEnd],
+          watchChange: [Function: watchChange]
+        },
+        {
+          name: 'vite:pre-alias',
+          applyToEnvironment: [Function: applyToEnvironment],
+          resolveId: [AsyncFunction: resolveId]
+        },
+        {
+          name: 'alias',
+          buildStart: [AsyncFunction: buildStart],
+          resolveId: [Function: resolveId]
+        },
+        {
+          name: 'vite:react-babel',
+          enforce: 'pre',
+          config: [Function: config],
+          configResolved: [Function: configResolved],
+          options: [Function: options],
+          transform: {
+            filter: {
+              id: {
+                include: /\.[tj]sx?(?:\?.*)?$/,
+                exclude: [ /\/node_modules\// ]
+              }
+            },
+            handler: [AsyncFunction: handler]
+          }
+        },
+        {
+          name: 'vite:react-refresh',
+          enforce: 'pre',
+          config: [Function: config],
+          resolveId: {
+            filter: { id: /^\/@react\-refresh$/ },
+            handler: [Function: handler]
+          },
+          load: {
+            filter: { id: /^\/@react\-refresh$/ },
+            handler: [Function: handler]
+          },
+          transformIndexHtml: [Function: transformIndexHtml]
+        },
+        {
+          name: 'vite:modulepreload-polyfill',
+          resolveId: {
+            filter: { id: /^vite\/modulepreload\-polyfill$/ },
+            handler: [Function: handler]
+          },
+          load: {
+            filter: { id: /^ vite\/modulepreload\-polyfill\.js$/ },
+            handler: [Function: handler]
+          }
+        },
+        {
+          name: 'vite:resolve-dev',
+          applyToEnvironment: [Function: applyToEnvironment],
+          resolveId: {
+            filter: {
+              id: {
+                exclude: [ /^\0/, /^virtual:/, /^\/virtual:/, /^__vite-/ ]
+              }
+            },
+            handler: [AsyncFunction: handler]
+          }
+        },
+        {
+          name: 'vite:resolve-builtin:get-environment',
+          buildStart: [Function: buildStart],
+          perEnvironmentStartEndDuringDev: true
+        },
+        BuiltinPlugin {
+          enforce: undefined,
+          name: 'builtin:vite-resolve',
+          _options: {
+            resolveOptions: {
+              isBuild: false,
+              isProduction: false,
+              asSrc: true,
+              preferRelative: false,
+              isRequire: undefined,
+              root: 'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro',
+              scan: false,
+              mainFields: [ 'browser', 'module', 'jsnext:main', 'jsnext', 'main' ],
+              conditions: [ 'module', 'browser', 'development|production' ],
+              externalConditions: [ 'node', 'module-sync' ],
+              extensions: [
+                '.mjs',  '.js',
+                '.mts',  '.ts',
+                '.jsx',  '.tsx',
+                '.json'
+              ],
+              tryIndex: true,
+              tryPrefix: undefined,
+              preserveSymlinks: false,
+              tsconfigPaths: false
+            },
+            environmentConsumer: 'client',
+            environmentName: 'client',
+            builtins: [],
+            external: [],
+            noExternal: [],
+            dedupe: [ 'react', 'react-dom' ],
+            disableCache: false,
+            legacyInconsistentCjsInterop: undefined,
+            finalizeBareSpecifier: [Function (anonymous)],
+            finalizeOtherSpecifiers: [Function (anonymous)],
+            resolveSubpathImports: [Function: resolveSubpathImports],
+            onWarn: [AsyncFunction: onWarn],
+            yarnPnp: false
+          },
+          getOrder: [AsyncFunction: wrappedHook],
+          load: [AsyncFunction: wrappedHook],
+          resolveId: [AsyncFunction: wrappedHook],
+          transform: [AsyncFunction: wrappedHook],
+          watchChange: [AsyncFunction: wrappedHook],
+          perEnvironmentWatchChangeDuringDev: true
+        },
+        {
+          name: 'vite:html-inline-proxy',
+          resolveId: {
+            filter: { id: /[?&]html-proxy\b/ },
+            handler: [Function: handler]
+          },
+          load: {
+            filter: { id: /[?&]html-proxy\b/ },
+            handler: [Function: handler]
+          }
+        },
+        {
+          name: 'vite:css',
+          buildStart: [Function: buildStart],
+          buildEnd: [Function: buildEnd],
+          load: {
+            filter: {
+              id: /\.(css|less|sass|scss|styl|stylus|pcss|postcss|sss)(?:$|\?)/
+            },
+            handler: [AsyncFunction: handler]
+          },
+          transform: {
+            filter: {
+              id: {
+                include: /\.(css|less|sass|scss|styl|stylus|pcss|postcss|sss)(?:$|\?)/,
+                exclude: [
+                  /[?&]commonjs-proxy/,
+                  /[?&](?:worker|sharedworker|raw|url)\b/
+                ]
+              }
+            },
+            handler: [AsyncFunction: handler]
+          }
+        },
+        BuiltinPlugin {
+          enforce: undefined,
+          name: 'builtin:oxc-runtime',
+          _options: undefined,
+          getOrder: [AsyncFunction: wrappedHook],
+          load: { handler: [AsyncFunction: wrappedHook], order: 'pre' },
+          resolveId: { handler: [AsyncFunction: wrappedHook], order: 'pre' },
+          transform: [AsyncFunction: wrappedHook],
+          watchChange: [AsyncFunction: wrappedHook]
+        },
+        {
+          name: 'vite:oxc',
+          configureServer: [Function: configureServer],
+          transform: [AsyncFunction: transform]
+        },
+        BuiltinPlugin {
+          enforce: undefined,
+          name: 'builtin:vite-json',
+          _options: { namedExports: true, stringify: 'auto', minify: false },
+          getOrder: [AsyncFunction: wrappedHook],
+          load: [AsyncFunction: wrappedHook],
+          resolveId: [AsyncFunction: wrappedHook],
+          transform: [AsyncFunction: wrappedHook],
+          watchChange: [AsyncFunction: wrappedHook]
+        },
+        {
+          name: 'vite:wasm-helper',
+          resolveId: {
+            filter: { id: /^ vite\/wasm\-helper\.js$/ },
+            handler: [Function: handler]
+          },
+          load: {
+            filter: {
+              id: [
+                /^ vite\/wasm\-helper\.js$/,
+                /(?<![?#].*)\.wasm\?init/
+              ]
+            },
+            handler: [AsyncFunction: handler]
+          },
+          renderChunk: undefined
+        },
+        {
+          name: 'vite:worker',
+          buildStart: [Function: buildStart],
+          load: {
+            filter: { id: /(?:\?|&)(worker|sharedworker)(?:&|$)/ },
+            handler: [AsyncFunction: handler]
+          },
+          transform: {
+            filter: { id: /(?:\?|&)worker_file&type=(\w+)(?:&|$)/ },
+            handler: [AsyncFunction: handler]
+          },
+          generateBundle: [Function: generateBundle],
+          watchChange: [Function: watchChange]
+        },
+        {
+          name: 'vite:asset',
+          perEnvironmentStartEndDuringDev: true,
+          buildStart: [Function: buildStart],
+          resolveId: {
+            filter: {
+              id: [
+                /(\?|&)url(?:&|$)/,
+                /\.(apng|bmp|png|jpe?g|jfif|pjpeg|pjp|gif|svg|ico|webp|avif|cur|jxl|mp4|webm|ogg|mp3|wav|flac|aac|opus|mov|m4a|vtt|woff2?|eot|ttf|otf|webmanifest|pdf|txt)(\?.*)?$/i
+              ]
+            },
+            handler: [Function: handler]
+          },
+          load: {
+            filter: {
+              id: {
+                include: [
+                  /(\?|&)raw(?:&|$)/,
+                  /(\?|&)url(?:&|$)/,
+                  /\.(apng|bmp|png|jpe?g|jfif|pjpeg|pjp|gif|svg|ico|webp|avif|cur|jxl|mp4|webm|ogg|mp3|wav|flac|aac|opus|mov|m4a|vtt|woff2?|eot|ttf|otf|webmanifest|pdf|txt)(\?.*)?$/i
+                ],
+                exclude: /^\0/
+              }
+            },
+            handler: [AsyncFunction: handler]
+          },
+          generateBundle: [Function: generateBundle],
+          watchChange: [Function: watchChange]
+        },
+        {
+          name: 'vite:forward-console',
+          apply: 'serve',
+          configureServer: [Function: configureServer]
+        },
+        BuiltinPlugin {
+          enforce: undefined,
+          name: 'builtin:vite-wasm-fallback',
+          _options: undefined,
+          getOrder: [AsyncFunction: wrappedHook],
+          load: [AsyncFunction: wrappedHook],
+          resolveId: [AsyncFunction: wrappedHook],
+          transform: [AsyncFunction: wrappedHook],
+          watchChange: [AsyncFunction: wrappedHook]
+        },
+        {
+          name: 'vite:define',
+          transform: { handler: [AsyncFunction: handler] }
+        },
+        {
+          name: 'vite:css-post',
+          renderStart: [Function: renderStart],
+          transform: {
+            filter: {
+              id: {
+                include: /\.(css|less|sass|scss|styl|stylus|pcss|postcss|sss)(?:$|\?)/,
+                exclude: [
+                  /[?&]commonjs-proxy/,
+                  /[?&](?:worker|sharedworker|raw|url)\b/
+                ]
+              }
+            },
+            handler: [AsyncFunction: handler]
+          },
+          generateBundle: [AsyncFunction: generateBundle]
+        },
+        {
+          name: 'vite:worker-import-meta-url',
+          applyToEnvironment: [Function: applyToEnvironment],
+          transform: {
+            filter: {
+              code: /\bnew\s+(?:Worker|SharedWorker)\s*\(\s*(new\s+URL\s*\(\s*('[^']+'|"[^"]+"|`[^`]+`)\s*,\s*import\.meta\.url\s*(?:,\s*)?\))/dg
+            },
+            handler: [AsyncFunction: handler]
+          }
+        },
+        {
+          name: 'vite:asset-import-meta-url',
+          applyToEnvironment: [Function: applyToEnvironment],
+          transform: {
+            filter: {
+              id: {
+                exclude: [
+                  /^ vite\/preload\-helper\.js$/,
+                  /^C:\\Users\\maxshmi\\AppData\\Local\\Temp\\vite\-slow\-repro\\node_modules\\\.pnpm\\vite@8\.0\.8\\node_modules\\vite\\dist\\client\\client\.mjs$/
+                ]
+              },
+              code: /\bnew\s+URL\s*\(\s*('[^']+'|"[^"]+"|`[^`]+`)\s*,\s*import\.meta\.url\s*(?:,\s*)?\)/dg
+            },
+            handler: [AsyncFunction: handler]
+          }
+        },
+        {
+          name: 'vite:dynamic-import-vars',
+          resolveId: {
+            filter: { id: /^ vite\/dynamic\-import\-helper\.js$/ },
+            handler: [Function: handler]
+          },
+          load: {
+            filter: { id: /^ vite\/dynamic\-import\-helper\.js$/ },
+            handler: [Function: handler]
+          },
+          transform: {
+            filter: {
+              id: {
+                exclude: /^C:\\Users\\maxshmi\\AppData\\Local\\Temp\\vite\-slow\-repro\\node_modules\\\.pnpm\\vite@8\.0\.8\\node_modules\\vite\\dist\\client\\client\.mjs$/
+              },
+              code: /\bimport\s*[(/]/
+            },
+            handler: [AsyncFunction: handler]
+          }
+        },
+        {
+          name: 'vite:import-glob',
+          buildStart: [Function: buildStart],
+          transform: {
+            filter: { code: 'import.meta.glob' },
+            handler: [AsyncFunction: handler]
+          },
+          hotUpdate: [Function: hotUpdate]
+        },
+        {
+          name: 'vite:client-inject',
+          buildStart: [AsyncFunction: buildStart],
+          transform: [AsyncFunction: transform]
+        },
+        {
+          name: 'vite:css-analysis',
+          transform: {
+            filter: {
+              id: {
+                include: /\.(css|less|sass|scss|styl|stylus|pcss|postcss|sss)(?:$|\?)/,
+                exclude: [
+                  /[?&]commonjs-proxy/,
+                  /[?&](?:worker|sharedworker|raw|url)\b/
+                ]
+              }
+            },
+            handler: [AsyncFunction: handler]
+          }
+        },
+        {
+          name: 'vite:import-analysis',
+          transform: [AsyncFunction: transform]
+        }
+      ],
+      optimizeDepsPluginNames: []
+    },
+    ssr: {
+      define: undefined,
+      resolve: {
+        externalConditions: [ 'node', 'module-sync' ],
+        extensions: [
+          '.mjs',  '.js',
+          '.mts',  '.ts',
+          '.jsx',  '.tsx',
+          '.json'
+        ],
+        dedupe: [ 'react', 'react-dom' ],
+        noExternal: [],
+        external: [],
+        preserveSymlinks: false,
+        tsconfigPaths: false,
+        alias: [
+          {
+            find: /^\/?@vite\/env/,
+            replacement: '/@fs/C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/vite@8.0.8/node_modules/vite/dist/client/env.mjs'
+          },
+          {
+            find: /^\/?@vite\/client/,
+            replacement: '/@fs/C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/vite@8.0.8/node_modules/vite/dist/client/client.mjs'
+          }
+        ],
+        mainFields: [ 'module', 'jsnext:main', 'jsnext' ],
+        conditions: [ 'module', 'node', 'development|production' ],
+        builtins: [
+          '_http_agent',         '_http_client',        '_http_common',
+          '_http_incoming',      '_http_outgoing',      '_http_server',
+          '_stream_duplex',      '_stream_passthrough', '_stream_readable',
+          '_stream_transform',   '_stream_wrap',        '_stream_writable',
+          '_tls_common',         '_tls_wrap',           'assert',
+          'assert/strict',       'async_hooks',         'buffer',
+          'child_process',       'cluster',             'console',
+          'constants',           'crypto',              'dgram',
+          'diagnostics_channel', 'dns',                 'dns/promises',
+          'domain',              'events',              'fs',
+          'fs/promises',         'http',                'http2',
+          'https',               'inspector',           'inspector/promises',
+          'module',              'net',                 'os',
+          'path',                'path/posix',          'path/win32',
+          'perf_hooks',          'process',             'punycode',
+          'querystring',         'readline',            'readline/promises',
+          'repl',                'stream',              'stream/consumers',
+          'stream/promises',     'stream/web',          'string_decoder',
+          'sys',                 'timers',              'timers/promises',
+          'tls',                 'trace_events',        'tty',
+          'url',                 'util',                'util/types',
+          'v8',                  'vm',                  'wasi',
+          'worker_threads',      'zlib',                /^node:/,
+          /^bun:/
+        ]
+      },
+      keepProcessEnv: true,
+      consumer: 'server',
+      optimizeDeps: {
+        include: [],
+        exclude: [],
+        needsInterop: [],
+        rolldownOptions: { resolve: { symlinks: true }, output: { topLevelVar: true } },
+        extensions: [],
+        disabled: undefined,
+        holdUntilCrawlEnd: true,
+        force: false,
+        ignoreOutdatedRequests: false,
+        noDiscovery: true,
+        rollupOptions: [Getter/Setter],
+        esbuildOptions: { preserveSymlinks: false }
+      },
+      dev: {
+        warmup: [],
+        sourcemap: { js: true },
+        sourcemapIgnoreList: [Function: isInNodeModules],
+        preTransformRequests: false,
+        createEnvironment: [Function: defaultCreateDevEnvironment],
+        recoverable: false,
+        moduleRunnerTransform: true
+      },
+      build: {
+        target: [
+          'chrome111',
+          'edge111',
+          'firefox114',
+          'safari16.4',
+          'ios16.4'
+        ],
+        polyfillModulePreload: true,
+        modulePreload: { polyfill: true },
+        outDir: 'dist',
+        assetsDir: 'assets',
+        assetsInlineLimit: 4096,
+        sourcemap: false,
+        terserOptions: {},
+        rolldownOptions: { platform: 'node', onwarn: [Function: onwarn] },
+        commonjsOptions: { include: [ /node_modules/ ], extensions: [ '.js', '.cjs' ] },
+        dynamicImportVarsOptions: { exclude: [ /node_modules/ ] },
+        write: true,
+        emptyOutDir: null,
+        copyPublicDir: true,
+        license: false,
+        manifest: false,
+        lib: false,
+        ssrManifest: false,
+        ssrEmitAssets: false,
+        reportCompressedSize: true,
+        chunkSizeWarningLimit: 500,
+        watch: null,
+        cssCodeSplit: true,
+        minify: false,
+        rollupOptions: { platform: 'node', onwarn: [Function: onwarn] },
+        ssr: true,
+        emitAssets: false,
+        createEnvironment: [Function: createEnvironment],
+        cssTarget: [
+          'chrome111',
+          'edge111',
+          'firefox114',
+          'safari16.4',
+          'ios16.4'
+        ],
+        cssMinify: 'lightningcss'
+      },
+      plugins: [
+        {
+          name: 'vite:watch-package-data',
+          buildStart: [Function: buildStart],
+          buildEnd: [Function: buildEnd],
+          watchChange: [Function: watchChange]
+        },
+        {
+          name: 'alias',
+          buildStart: [AsyncFunction: buildStart],
+          resolveId: [Function: resolveId]
+        },
+        {
+          name: 'vite:react-babel',
+          enforce: 'pre',
+          config: [Function: config],
+          configResolved: [Function: configResolved],
+          options: [Function: options],
+          transform: {
+            filter: {
+              id: {
+                include: /\.[tj]sx?(?:\?.*)?$/,
+                exclude: [ /\/node_modules\// ]
+              }
+            },
+            handler: [AsyncFunction: handler]
+          }
+        },
+        {
+          name: 'vite:react-refresh',
+          enforce: 'pre',
+          config: [Function: config],
+          resolveId: {
+            filter: { id: /^\/@react\-refresh$/ },
+            handler: [Function: handler]
+          },
+          load: {
+            filter: { id: /^\/@react\-refresh$/ },
+            handler: [Function: handler]
+          },
+          transformIndexHtml: [Function: transformIndexHtml]
+        },
+        {
+          name: 'vite:modulepreload-polyfill',
+          resolveId: {
+            filter: { id: /^vite\/modulepreload\-polyfill$/ },
+            handler: [Function: handler]
+          },
+          load: {
+            filter: { id: /^ vite\/modulepreload\-polyfill\.js$/ },
+            handler: [Function: handler]
+          }
+        },
+        {
+          name: 'vite:resolve-builtin:get-environment',
+          buildStart: [Function: buildStart],
+          perEnvironmentStartEndDuringDev: true
+        },
+        BuiltinPlugin {
+          enforce: undefined,
+          name: 'builtin:vite-resolve',
+          _options: {
+            resolveOptions: {
+              isBuild: false,
+              isProduction: false,
+              asSrc: true,
+              preferRelative: false,
+              isRequire: undefined,
+              root: 'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro',
+              scan: false,
+              mainFields: [ 'module', 'jsnext:main', 'jsnext', 'main' ],
+              conditions: [ 'module', 'node', 'development|production' ],
+              externalConditions: [ 'node', 'module-sync' ],
+              extensions: [
+                '.mjs',  '.js',
+                '.mts',  '.ts',
+                '.jsx',  '.tsx',
+                '.json'
+              ],
+              tryIndex: true,
+              tryPrefix: undefined,
+              preserveSymlinks: false,
+              tsconfigPaths: false
+            },
+            environmentConsumer: 'server',
+            environmentName: 'ssr',
+            builtins: [
+              '_http_agent',
+              '_http_client',
+              '_http_common',
+              '_http_incoming',
+              '_http_outgoing',
+              '_http_server',
+              '_stream_duplex',
+              '_stream_passthrough',
+              '_stream_readable',
+              '_stream_transform',
+              '_stream_wrap',
+              '_stream_writable',
+              '_tls_common',
+              '_tls_wrap',
+              'assert',
+              'assert/strict',
+              'async_hooks',
+              'buffer',
+              'child_process',
+              'cluster',
+              'console',
+              'constants',
+              'crypto',
+              'dgram',
+              'diagnostics_channel',
+              'dns',
+              'dns/promises',
+              'domain',
+              'events',
+              'fs',
+              'fs/promises',
+              'http',
+              'http2',
+              'https',
+              'inspector',
+              'inspector/promises',
+              'module',
+              'net',
+              'os',
+              'path',
+              'path/posix',
+              'path/win32',
+              'perf_hooks',
+              'process',
+              'punycode',
+              'querystring',
+              'readline',
+              'readline/promises',
+              'repl',
+              'stream',
+              'stream/consumers',
+              'stream/promises',
+              'stream/web',
+              'string_decoder',
+              'sys',
+              'timers',
+              'timers/promises',
+              'tls',
+              'trace_events',
+              'tty',
+              'url',
+              'util',
+              'util/types',
+              'v8',
+              'vm',
+              'wasi',
+              'worker_threads',
+              'zlib',
+              /^node:/,
+              /^bun:/
+            ],
+            external: [],
+            noExternal: [],
+            dedupe: [ 'react', 'react-dom' ],
+            disableCache: false,
+            legacyInconsistentCjsInterop: undefined,
+            finalizeBareSpecifier: undefined,
+            finalizeOtherSpecifiers: undefined,
+            resolveSubpathImports: [Function: resolveSubpathImports],
+            onWarn: [AsyncFunction: onWarn],
+            yarnPnp: false
+          },
+          getOrder: [AsyncFunction: wrappedHook],
+          load: [AsyncFunction: wrappedHook],
+          resolveId: [AsyncFunction: wrappedHook],
+          transform: [AsyncFunction: wrappedHook],
+          watchChange: [AsyncFunction: wrappedHook],
+          perEnvironmentWatchChangeDuringDev: true
+        },
+        {
+          name: 'vite:html-inline-proxy',
+          resolveId: {
+            filter: { id: /[?&]html-proxy\b/ },
+            handler: [Function: handler]
+          },
+          load: {
+            filter: { id: /[?&]html-proxy\b/ },
+            handler: [Function: handler]
+          }
+        },
+        {
+          name: 'vite:css',
+          buildStart: [Function: buildStart],
+          buildEnd: [Function: buildEnd],
+          load: {
+            filter: {
+              id: /\.(css|less|sass|scss|styl|stylus|pcss|postcss|sss)(?:$|\?)/
+            },
+            handler: [AsyncFunction: handler]
+          },
+          transform: {
+            filter: {
+              id: {
+                include: /\.(css|less|sass|scss|styl|stylus|pcss|postcss|sss)(?:$|\?)/,
+                exclude: [
+                  /[?&]commonjs-proxy/,
+                  /[?&](?:worker|sharedworker|raw|url)\b/
+                ]
+              }
+            },
+            handler: [AsyncFunction: handler]
+          }
+        },
+        BuiltinPlugin {
+          enforce: undefined,
+          name: 'builtin:oxc-runtime',
+          _options: undefined,
+          getOrder: [AsyncFunction: wrappedHook],
+          load: { handler: [AsyncFunction: wrappedHook], order: 'pre' },
+          resolveId: { handler: [AsyncFunction: wrappedHook], order: 'pre' },
+          transform: [AsyncFunction: wrappedHook],
+          watchChange: [AsyncFunction: wrappedHook]
+        },
+        {
+          name: 'vite:oxc',
+          configureServer: [Function: configureServer],
+          transform: [AsyncFunction: transform]
+        },
+        BuiltinPlugin {
+          enforce: undefined,
+          name: 'builtin:vite-json',
+          _options: { namedExports: true, stringify: 'auto', minify: false },
+          getOrder: [AsyncFunction: wrappedHook],
+          load: [AsyncFunction: wrappedHook],
+          resolveId: [AsyncFunction: wrappedHook],
+          transform: [AsyncFunction: wrappedHook],
+          watchChange: [AsyncFunction: wrappedHook]
+        },
+        {
+          name: 'vite:wasm-helper',
+          resolveId: {
+            filter: { id: /^ vite\/wasm\-helper\.js$/ },
+            handler: [Function: handler]
+          },
+          load: {
+            filter: {
+              id: [
+                /^ vite\/wasm\-helper\.js$/,
+                /(?<![?#].*)\.wasm\?init/
+              ]
+            },
+            handler: [AsyncFunction: handler]
+          },
+          renderChunk: {
+            filter: { code: /__VITE_WASM_INIT__([\w$]+)__/g },
+            handler: [AsyncFunction: handler]
+          }
+        },
+        {
+          name: 'vite:worker',
+          buildStart: [Function: buildStart],
+          load: {
+            filter: { id: /(?:\?|&)(worker|sharedworker)(?:&|$)/ },
+            handler: [AsyncFunction: handler]
+          },
+          transform: {
+            filter: { id: /(?:\?|&)worker_file&type=(\w+)(?:&|$)/ },
+            handler: [AsyncFunction: handler]
+          },
+          generateBundle: [Function: generateBundle],
+          watchChange: [Function: watchChange]
+        },
+        {
+          name: 'vite:asset',
+          perEnvironmentStartEndDuringDev: true,
+          buildStart: [Function: buildStart],
+          resolveId: {
+            filter: {
+              id: [
+                /(\?|&)url(?:&|$)/,
+                /\.(apng|bmp|png|jpe?g|jfif|pjpeg|pjp|gif|svg|ico|webp|avif|cur|jxl|mp4|webm|ogg|mp3|wav|flac|aac|opus|mov|m4a|vtt|woff2?|eot|ttf|otf|webmanifest|pdf|txt)(\?.*)?$/i
+              ]
+            },
+            handler: [Function: handler]
+          },
+          load: {
+            filter: {
+              id: {
+                include: [
+                  /(\?|&)raw(?:&|$)/,
+                  /(\?|&)url(?:&|$)/,
+                  /\.(apng|bmp|png|jpe?g|jfif|pjpeg|pjp|gif|svg|ico|webp|avif|cur|jxl|mp4|webm|ogg|mp3|wav|flac|aac|opus|mov|m4a|vtt|woff2?|eot|ttf|otf|webmanifest|pdf|txt)(\?.*)?$/i
+                ],
+                exclude: /^\0/
+              }
+            },
+            handler: [AsyncFunction: handler]
+          },
+          generateBundle: [Function: generateBundle],
+          watchChange: [Function: watchChange]
+        },
+        {
+          name: 'vite:forward-console',
+          apply: 'serve',
+          configureServer: [Function: configureServer]
+        },
+        BuiltinPlugin {
+          enforce: undefined,
+          name: 'builtin:vite-wasm-fallback',
+          _options: undefined,
+          getOrder: [AsyncFunction: wrappedHook],
+          load: [AsyncFunction: wrappedHook],
+          resolveId: [AsyncFunction: wrappedHook],
+          transform: [AsyncFunction: wrappedHook],
+          watchChange: [AsyncFunction: wrappedHook]
+        },
+        {
+          name: 'vite:define',
+          transform: { handler: [AsyncFunction: handler] }
+        },
+        {
+          name: 'vite:css-post',
+          renderStart: [Function: renderStart],
+          transform: {
+            filter: {
+              id: {
+                include: /\.(css|less|sass|scss|styl|stylus|pcss|postcss|sss)(?:$|\?)/,
+                exclude: [
+                  /[?&]commonjs-proxy/,
+                  /[?&](?:worker|sharedworker|raw|url)\b/
+                ]
+              }
+            },
+            handler: [AsyncFunction: handler]
+          },
+          generateBundle: [AsyncFunction: generateBundle]
+        },
+        {
+          name: 'vite:dynamic-import-vars',
+          resolveId: {
+            filter: { id: /^ vite\/dynamic\-import\-helper\.js$/ },
+            handler: [Function: handler]
+          },
+          load: {
+            filter: { id: /^ vite\/dynamic\-import\-helper\.js$/ },
+            handler: [Function: handler]
+          },
+          transform: {
+            filter: {
+              id: {
+                exclude: /^C:\\Users\\maxshmi\\AppData\\Local\\Temp\\vite\-slow\-repro\\node_modules\\\.pnpm\\vite@8\.0\.8\\node_modules\\vite\\dist\\client\\client\.mjs$/
+              },
+              code: /\bimport\s*[(/]/
+            },
+            handler: [AsyncFunction: handler]
+          }
+        },
+        {
+          name: 'vite:import-glob',
+          buildStart: [Function: buildStart],
+          transform: {
+            filter: { code: 'import.meta.glob' },
+            handler: [AsyncFunction: handler]
+          },
+          hotUpdate: [Function: hotUpdate]
+        },
+        {
+          name: 'vite:client-inject',
+          buildStart: [AsyncFunction: buildStart],
+          transform: [AsyncFunction: transform]
+        },
+        {
+          name: 'vite:css-analysis',
+          transform: {
+            filter: {
+              id: {
+                include: /\.(css|less|sass|scss|styl|stylus|pcss|postcss|sss)(?:$|\?)/,
+                exclude: [
+                  /[?&]commonjs-proxy/,
+                  /[?&](?:worker|sharedworker|raw|url)\b/
+                ]
+              }
+            },
+            handler: [AsyncFunction: handler]
+          }
+        },
+        {
+          name: 'vite:import-analysis',
+          transform: [AsyncFunction: transform]
+        }
+      ],
+      optimizeDepsPluginNames: []
+    }
+  },
+  configFile: 'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/vite.config.ts',
+  configFileDependencies: [
+    'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/vite.config.ts'
+  ],
+  inlineConfig: {
+    root: undefined,
+    base: undefined,
+    mode: undefined,
+    configFile: undefined,
+    configLoader: undefined,
+    logLevel: undefined,
+    clearScreen: undefined,
+    server: { port: 5199, host: undefined },
+    forceOptimizeDeps: undefined,
+    experimental: { bundledDev: undefined },
+    build: { rolldownOptions: undefined, rollupOptions: [Getter/Setter] },
+    worker: { rolldownOptions: undefined, rollupOptions: [Getter/Setter] },
+    optimizeDeps: { rolldownOptions: undefined, rollupOptions: [Getter/Setter] }
+  },
+  root: 'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro',
+  base: '/',
+  decodedBase: '/',
+  rawBase: '/',
+  publicDir: 'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/public',
+  cacheDir: 'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite',
+  command: 'serve',
+  mode: 'development',
+  isBundled: false,
+  isWorker: false,
+  mainConfig: null,
+  bundleChain: [],
+  isProduction: false,
+  css: {
+    transformer: 'postcss',
+    preprocessorMaxWorkers: true,
+    devSourcemap: false
+  },
+  json: { namedExports: true, stringify: 'auto' },
+  oxc: {
+    jsxInject: undefined,
+    include: undefined,
+    exclude: undefined,
+    jsx: { development: true, runtime: 'automatic' }
+  },
+  builder: undefined,
+  preview: {
+    port: 4173,
+    strictPort: false,
+    host: undefined,
+    allowedHosts: [],
+    https: undefined,
+    open: false,
+    proxy: undefined,
+    cors: {
+      origin: /^https?:\/\/(?:(?:[^:]+\.)?localhost|127\.0\.0\.1|\[::1\])(?::\d+)?$/
+    },
+    headers: {}
+  },
+  envDir: 'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro',
+  env: {
+    VITE_NO_DISCOVERY: '1',
+    BASE_URL: '/',
+    MODE: 'development',
+    DEV: true,
+    PROD: false
+  },
+  assetsInclude: [Function: assetsInclude],
+  rawAssetsInclude: [],
+  logger: {
+    hasWarned: true,
+    info: [Function: info],
+    warn: [Function: warn],
+    warnOnce: [Function: warnOnce],
+    error: [Function: error],
+    clearScreen: [Function: clearScreen],
+    hasErrorLogged: [Function: hasErrorLogged]
+  },
+  packageCache: Map(1) {
+    'fnpd_C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro' => {
+      dir: 'C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro',
+      data: {
+        name: 'vite-slow-optimizedeps-repro',
+        private: true,
+        type: 'module',
+        scripts: {
+          dev: 'vite',
+          'dev:debug': 'vite --debug',
+          bench: 'node bench.mjs',
+          'bench:fix': 'VITE_NO_DISCOVERY=1 node bench.mjs'
+        },
+        dependencies: {
+          '@base-ui/react': '^1.0.0',
+          '@sentry/react': '^9.0.0',
+          'class-variance-authority': '^0.7.0',
+          clsx: '^2.0.0',
+          'date-fns': '^4.0.0',
+          'embla-carousel-react': '^8.0.0',
+          'input-otp': '^1.0.0',
+          'lucide-react': '^0.400.0',
+          'next-themes': '^0.4.0',
+          react: '^19.0.0',
+          'react-day-picker': '^9.0.0',
+          'react-dom': '^19.0.0',
+          'react-json-view-lite': '^2.0.0',
+          'react-resizable-panels': '^2.0.0',
+          'react-router': '^7.0.0',
+          recharts: '^2.0.0',
+          sonner: '^2.0.0',
+          'tailwind-merge': '^2.0.0',
+          vaul: '^1.0.0'
+        },
+        devDependencies: { '@vitejs/plugin-react': '^4.0.0', vite: '^8.0.0' }
+      },
+      hasSideEffects: [Function: hasSideEffects],
+      setResolvedCache: [Function: setResolvedCache],
+      getResolvedCache: [Function: getResolvedCache]
+    },
+    set: [Function (anonymous)]
+  },
+  appType: 'spa',
+  future: undefined,
+  ssr: {
+    target: 'node',
+    optimizeDeps: {
+      esbuildOptions: { preserveSymlinks: false },
+      include: [],
+      exclude: [],
+      needsInterop: [],
+      rolldownOptions: { resolve: { symlinks: true }, output: { topLevelVar: true } },
+      extensions: [],
+      holdUntilCrawlEnd: true,
+      force: false,
+      ignoreOutdatedRequests: false,
+      noDiscovery: true,
+      rollupOptions: { resolve: { symlinks: true }, output: { topLevelVar: true } }
+    },
+    external: [],
+    noExternal: [],
+    resolve: {
+      conditions: [ 'module', 'node', 'development|production' ],
+      externalConditions: [ 'node', 'module-sync' ]
+    }
+  },
+  dev: {
+    warmup: [],
+    sourcemap: { js: true },
+    sourcemapIgnoreList: [Function: isInNodeModules],
+    preTransformRequests: false,
+    createEnvironment: [Function: defaultCreateDevEnvironment],
+    recoverable: false,
+    moduleRunnerTransform: false
+  },
+  devtools: { config: { host: 'localhost' }, enabled: false },
+  webSocketToken: 'Fm4y7IYWNdNU',
+  getSortedPlugins: [Function: getSortedPlugins],
+  getSortedPluginHooks: [Function: getSortedPluginHooks],
+  createResolver: [Function: createResolver],
+  fsDenyGlob: [Function: arrayMatcher],
+  safeModulePaths: Set(0) {},
+  Symbol(vite:resolved-config): true
+}
+2026-04-19T05:43:19.638Z vite:deps (client) [32mremoving old cache dir C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps[39m
+2026-04-19T05:43:19.665Z vite:resolve [33m22.54ms[39m [36m@base-ui/react[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/index.js[22m
+2026-04-19T05:43:19.669Z vite:resolve [32m3.33ms[39m [36m@base-ui/react/accordion[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/accordion/index.js[22m
+2026-04-19T05:43:19.676Z vite:resolve [32m6.69ms[39m [36m@base-ui/react/alert-dialog[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/alert-dialog/index.js[22m
+2026-04-19T05:43:19.681Z vite:resolve [32m4.59ms[39m [36m@base-ui/react/avatar[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/avatar/index.js[22m
+2026-04-19T05:43:19.752Z vite:resolve [31m71.04ms[39m [36m@base-ui/react/button[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/button/index.js[22m
+2026-04-19T05:43:19.755Z vite:resolve [32m3.03ms[39m [36m@base-ui/react/checkbox[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/checkbox/index.js[22m
+2026-04-19T05:43:19.758Z vite:resolve [32m2.54ms[39m [36m@base-ui/react/collapsible[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/collapsible/index.js[22m
+2026-04-19T05:43:19.760Z vite:resolve [32m1.89ms[39m [36m@base-ui/react/context-menu[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/context-menu/index.js[22m
+2026-04-19T05:43:19.762Z vite:resolve [32m1.83ms[39m [36m@base-ui/react/dialog[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/dialog/index.js[22m
+2026-04-19T05:43:19.764Z vite:resolve [32m1.88ms[39m [36m@base-ui/react/direction-provider[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/direction-provider/index.js[22m
+2026-04-19T05:43:19.766Z vite:resolve [32m1.77ms[39m [36m@base-ui/react/input[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/input/index.js[22m
+2026-04-19T05:43:19.768Z vite:resolve [32m2.23ms[39m [36m@base-ui/react/menu[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/menu/index.js[22m
+2026-04-19T05:43:19.770Z vite:resolve [32m2.04ms[39m [36m@base-ui/react/merge-props[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/merge-props/index.js[22m
+2026-04-19T05:43:19.773Z vite:resolve [32m2.72ms[39m [36m@base-ui/react/scroll-area[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/scroll-area/index.js[22m
+2026-04-19T05:43:19.775Z vite:resolve [32m2.16ms[39m [36m@base-ui/react/select[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/select/index.js[22m
+2026-04-19T05:43:19.778Z vite:resolve [32m2.20ms[39m [36m@base-ui/react/separator[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/separator/index.js[22m
+2026-04-19T05:43:19.780Z vite:resolve [32m2.22ms[39m [36m@base-ui/react/switch[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/switch/index.js[22m
+2026-04-19T05:43:19.782Z vite:resolve [32m1.95ms[39m [36m@base-ui/react/tabs[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/tabs/index.js[22m
+2026-04-19T05:43:19.784Z vite:resolve [32m2.03ms[39m [36m@base-ui/react/tooltip[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/tooltip/index.js[22m
+2026-04-19T05:43:19.787Z vite:resolve [32m2.00ms[39m [36m@base-ui/react/use-render[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+react@1.4.0_@date-_1172433dfff2b969d9090acb337a87cd/node_modules/@base-ui/react/esm/use-render/index.js[22m
+2026-04-19T05:43:19.792Z vite:resolve [32m5.59ms[39m [36m@sentry/react[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@sentry+react@9.47.1_react@19.2.5/node_modules/@sentry/react/build/esm/index.js[22m
+2026-04-19T05:43:19.799Z vite:resolve [32m6.15ms[39m [36mclass-variance-authority[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/class-variance-authority@0.7.1/node_modules/class-variance-authority/dist/index.mjs[22m
+2026-04-19T05:43:19.802Z vite:resolve [32m3.44ms[39m [36mclsx[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/clsx@2.1.1/node_modules/clsx/dist/clsx.mjs[22m
+2026-04-19T05:43:19.807Z vite:resolve [32m4.13ms[39m [36mdate-fns[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/date-fns@4.1.0/node_modules/date-fns/index.js[22m
+2026-04-19T05:43:19.812Z vite:resolve [32m4.96ms[39m [36membla-carousel-react[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/embla-carousel-react@8.6.0_react@19.2.5/node_modules/embla-carousel-react/esm/embla-carousel-react.esm.js[22m
+2026-04-19T05:43:19.816Z vite:resolve [32m4.10ms[39m [36minput-otp[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/input-otp@1.4.2_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/input-otp/dist/index.mjs[22m
+2026-04-19T05:43:19.821Z vite:resolve [32m4.76ms[39m [36mlucide-react[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lucide-react@0.400.0_react@19.2.5/node_modules/lucide-react/dist/esm/lucide-react.js[22m
+2026-04-19T05:43:19.826Z vite:resolve [32m4.29ms[39m [36mnext-themes[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/next-themes@0.4.6_react-dom_a5220dab87d0088e8c1f32967a75e5d5/node_modules/next-themes/dist/index.mjs[22m
+2026-04-19T05:43:19.830Z vite:resolve [32m4.69ms[39m [36mreact[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react@19.2.5/node_modules/react/index.js[22m
+2026-04-19T05:43:19.836Z vite:resolve [32m5.80ms[39m [36mreact-day-picker[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-day-picker@9.14.0_react@19.2.5/node_modules/react-day-picker/dist/esm/index.js[22m
+2026-04-19T05:43:19.841Z vite:resolve [32m4.27ms[39m [36mreact-dom[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-dom@19.2.5_react@19.2.5/node_modules/react-dom/index.js[22m
+2026-04-19T05:43:19.844Z vite:resolve [32m2.68ms[39m [36mreact-dom/client[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-dom@19.2.5_react@19.2.5/node_modules/react-dom/client.js[22m
+2026-04-19T05:43:19.849Z vite:resolve [32m5.16ms[39m [36mreact-json-view-lite[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-json-view-lite@2.5.0_react@19.2.5/node_modules/react-json-view-lite/dist/index.modern.js[22m
+2026-04-19T05:43:19.854Z vite:resolve [32m5.09ms[39m [36mreact-resizable-panels[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-resizable-panels@2.1._787241755298e0d8d0ed0216a46f34b6/node_modules/react-resizable-panels/dist/react-resizable-panels.browser.development.esm.js[22m
+2026-04-19T05:43:19.860Z vite:resolve [32m5.32ms[39m [36mreact-router[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-router@7.14.1_react-d_d5aa72ad61342d6475436ccf5e85088a/node_modules/react-router/dist/development/index.mjs[22m
+2026-04-19T05:43:19.862Z vite:resolve [32m1.28ms[39m [36mreact/jsx-dev-runtime[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react@19.2.5/node_modules/react/jsx-dev-runtime.js[22m
+2026-04-19T05:43:19.863Z vite:resolve [32m1.14ms[39m [36mreact/jsx-runtime[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react@19.2.5/node_modules/react/jsx-runtime.js[22m
+2026-04-19T05:43:19.868Z vite:resolve [32m4.60ms[39m [36mrecharts[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/recharts@2.15.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/recharts/es6/index.js[22m
+2026-04-19T05:43:19.872Z vite:resolve [32m3.92ms[39m [36msonner[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/sonner@2.0.7_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/sonner/dist/index.mjs[22m
+2026-04-19T05:43:19.875Z vite:resolve [32m3.67ms[39m [36mtailwind-merge[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/tailwind-merge@2.6.1/node_modules/tailwind-merge/dist/bundle-mjs.mjs[22m
+2026-04-19T05:43:19.879Z vite:resolve [32m3.92ms[39m [36mvaul[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/vaul@1.1.2_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/vaul/dist/index.mjs[22m
+2026-04-19T05:43:19.885Z vite:deps [32mcreating package.json in C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps_temp_3aa44535[39m
+[33mWarning: Invalid input options (1 issue found)
+- For the "jsx". Invalid key: Expected never but received "jsx". [0m
+2026-04-19T05:43:20.044Z vite:resolve [33m18.83ms[39m [36mreact[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react@19.2.5/node_modules/react/index.js[22m
+2026-04-19T05:43:20.047Z vite:resolve [33m15.57ms[39m [36m@radix-ui/react-dialog[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-dialog@1.1._454b6a95dcb58cfc7f9399bb39cf865e/node_modules/@radix-ui/react-dialog/dist/index.mjs[22m
+2026-04-19T05:43:20.049Z vite:resolve [33m17.78ms[39m [36m@sentry/browser[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@sentry+browser@9.47.1/node_modules/@sentry/browser/build/npm/esm/index.js[22m
+2026-04-19T05:43:20.066Z vite:resolve [33m34.21ms[39m [36mclsx[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/clsx@2.1.1/node_modules/clsx/dist/clsx.mjs[22m
+2026-04-19T05:43:20.067Z vite:resolve [33m21.83ms[39m [36mreact-dom[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-dom@19.2.5_react@19.2.5/node_modules/react-dom/index.js[22m
+2026-04-19T05:43:20.075Z vite:resolve [33m29.81ms[39m [36m@date-fns/tz[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@date-fns+tz@1.4.1/node_modules/@date-fns/tz/index.js[22m
+2026-04-19T05:43:20.075Z vite:resolve [33m29.96ms[39m [36membla-carousel[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/embla-carousel@8.6.0/node_modules/embla-carousel/esm/embla-carousel.esm.js[22m
+2026-04-19T05:43:20.076Z vite:resolve [33m30.39ms[39m [36membla-carousel-reactive-utils[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/embla-carousel-reactive-utils@8.6.0_embla-carousel@8.6.0/node_modules/embla-carousel-reactive-utils/esm/embla-carousel-reactive-utils.esm.js[22m
+2026-04-19T05:43:20.123Z vite:resolve [31m55.29ms[39m [36mreact/jsx-runtime[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react@19.2.5/node_modules/react/jsx-runtime.js[22m
+2026-04-19T05:43:20.124Z vite:resolve [31m62.27ms[39m [36mreact[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react@19.2.5/node_modules/react/index.js[22m
+2026-04-19T05:43:20.125Z vite:resolve [33m40.41ms[39m [36m@base-ui/utils/warn[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/warn.js[22m
+2026-04-19T05:43:20.125Z vite:resolve [33m40.68ms[39m [36m@base-ui/utils/useStableCallback[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useStableCallback.js[22m
+2026-04-19T05:43:20.125Z vite:resolve [33m40.68ms[39m [36m@base-ui/utils/useIsoLayoutEffect[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js[22m
+2026-04-19T05:43:20.141Z vite:resolve [31m54.59ms[39m [36m@base-ui/utils/useControlled[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useControlled.js[22m
+2026-04-19T05:43:20.141Z vite:resolve [33m43.99ms[39m [36m@base-ui/utils/useMergedRefs[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useMergedRefs.js[22m
+2026-04-19T05:43:20.141Z vite:resolve [33m43.95ms[39m [36m@base-ui/utils/useTimeout[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useTimeout.js[22m
+2026-04-19T05:43:20.141Z vite:resolve [33m44.11ms[39m [36m@base-ui/utils/getReactElementRef[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/getReactElementRef.js[22m
+2026-04-19T05:43:20.141Z vite:resolve [33m44.39ms[39m [36m@base-ui/utils/mergeObjects[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/mergeObjects.js[22m
+2026-04-19T05:43:20.146Z vite:resolve [33m48.83ms[39m [36m@base-ui/utils/formatErrorMessage[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/formatErrorMessage.js[22m
+2026-04-19T05:43:20.146Z vite:resolve [33m49.03ms[39m [36m@base-ui/utils/owner[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/owner.js[22m
+2026-04-19T05:43:20.161Z vite:resolve [31m62.16ms[39m [36m@base-ui/utils/inertValue[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/inertValue.js[22m
+2026-04-19T05:43:20.163Z vite:resolve [31m61.52ms[39m [36m@base-ui/utils/useForcedRerendering[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useForcedRerendering.js[22m
+2026-04-19T05:43:20.174Z vite:resolve [31m50.39ms[39m [36m@radix-ui/react-focus-guards[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-focus-guards@1.1.3_react@19.2.5/node_modules/@radix-ui/react-focus-guards/dist/index.mjs[22m
+2026-04-19T05:43:20.174Z vite:resolve [31m50.53ms[39m [36m@radix-ui/react-portal[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-portal@1.1._eaddc4e2048f6908939e1e38192f1908/node_modules/@radix-ui/react-portal/dist/index.mjs[22m
+2026-04-19T05:43:20.174Z vite:resolve [31m50.62ms[39m [36m@radix-ui/react-primitive[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-primitive@2_8e03f4f17f54616b59ea32a848c3f2bc/node_modules/@radix-ui/react-primitive/dist/index.mjs[22m
+2026-04-19T05:43:20.182Z vite:resolve [31m54.66ms[39m [36maria-hidden[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/aria-hidden@1.2.6/node_modules/aria-hidden/dist/es2015/index.js[22m
+2026-04-19T05:43:20.182Z vite:resolve [31m58.83ms[39m [36m@radix-ui/react-id[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-id@1.1.1_react@19.2.5/node_modules/@radix-ui/react-id/dist/index.mjs[22m
+2026-04-19T05:43:20.183Z vite:resolve [31m59.16ms[39m [36m@radix-ui/react-dismissable-layer[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-dismissable_175284cd584c06074ccb64580762700b/node_modules/@radix-ui/react-dismissable-layer/dist/index.mjs[22m
+2026-04-19T05:43:20.183Z vite:resolve [31m59.80ms[39m [36m@radix-ui/react-context[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-context@1.1.2_react@19.2.5/node_modules/@radix-ui/react-context/dist/index.mjs[22m
+2026-04-19T05:43:20.188Z vite:resolve [31m64.40ms[39m [36m@radix-ui/react-focus-scope[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-focus-scope_0d887ab040cdff0546d165d715df1cb5/node_modules/@radix-ui/react-focus-scope/dist/index.mjs[22m
+2026-04-19T05:43:20.188Z vite:resolve [33m49.83ms[39m [36m@base-ui/utils/useOnFirstRender[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useOnFirstRender.js[22m
+2026-04-19T05:43:20.193Z vite:resolve [31m53.79ms[39m [36m@base-ui/utils/visuallyHidden[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/visuallyHidden.js[22m
+2026-04-19T05:43:20.193Z vite:resolve [31m59.96ms[39m [36m@sentry/core[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@sentry+core@9.47.1/node_modules/@sentry/core/build/esm/index.js[22m
+2026-04-19T05:43:20.249Z vite:resolve [31m110.25ms[39m [36m@base-ui/utils/useRefWithInit[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useRefWithInit.js[22m
+2026-04-19T05:43:20.250Z vite:resolve [31m110.53ms[39m [36m@base-ui/utils/empty[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/empty.js[22m
+2026-04-19T05:43:20.250Z vite:resolve [31m109.66ms[39m [36m@base-ui/utils/useId[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useId.js[22m
+2026-04-19T05:43:20.250Z vite:resolve [31m109.70ms[39m [36m@base-ui/utils/fastHooks[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/fastHooks.js[22m
+2026-04-19T05:43:20.251Z vite:resolve [31m95.63ms[39m [36mlodash/isNil[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/isNil.js[22m
+2026-04-19T05:43:20.251Z vite:resolve [31m95.81ms[39m [36mlodash/sortBy[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/sortBy.js[22m
+2026-04-19T05:43:20.252Z vite:resolve [31m87.16ms[39m [36mlodash/isFunction[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/isFunction.js[22m
+2026-04-19T05:43:20.252Z vite:resolve [31m87.32ms[39m [36mlodash/upperFirst[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/upperFirst.js[22m
+2026-04-19T05:43:20.252Z vite:resolve [31m87.77ms[39m [36mvictory-vendor/d3-shape[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/victory-vendor@36.9.2/node_modules/victory-vendor/es/d3-shape.js[22m
+2026-04-19T05:43:20.253Z vite:resolve [31m82.91ms[39m [36mlodash/maxBy[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/maxBy.js[22m
+2026-04-19T05:43:20.253Z vite:resolve [31m88.04ms[39m [36mreact-smooth[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-smooth@4.0.4_react-do_02374afd87a38af76607282314906c31/node_modules/react-smooth/es6/index.js[22m
+2026-04-19T05:43:20.253Z vite:resolve [31m83.16ms[39m [36mlodash/minBy[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/minBy.js[22m
+2026-04-19T05:43:20.253Z vite:resolve [31m147.20ms[39m [36m@base-ui/utils/isElementDisabled[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/isElementDisabled.js[22m
+2026-04-19T05:43:20.255Z vite:resolve [31m81.67ms[39m [36mlodash/get[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/get.js[22m
+2026-04-19T05:43:20.255Z vite:resolve [31m67.60ms[39m [36mlodash/isEqual[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/isEqual.js[22m
+2026-04-19T05:43:20.256Z vite:resolve [31m119.04ms[39m [36m@base-ui/utils/addEventListener[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/addEventListener.js[22m
+2026-04-19T05:43:20.257Z vite:resolve [31m150.24ms[39m [36m@base-ui/utils/safeReact[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/safeReact.js[22m
+2026-04-19T05:43:20.260Z vite:resolve [31m96.93ms[39m [36mlodash/throttle[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/throttle.js[22m
+2026-04-19T05:43:20.261Z vite:resolve [31m71.17ms[39m [36m@base-ui/utils/store[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/store/index.js[22m
+2026-04-19T05:43:20.262Z vite:resolve [31m70.57ms[39m [36mvictory-vendor/d3-scale[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/victory-vendor@36.9.2/node_modules/victory-vendor/es/d3-scale.js[22m
+2026-04-19T05:43:20.262Z vite:resolve [31m70.97ms[39m [36mlodash/range[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/range.js[22m
+2026-04-19T05:43:20.265Z vite:resolve [31m128.11ms[39m [36m@base-ui/utils/detectBrowser[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/detectBrowser.js[22m
+2026-04-19T05:43:20.267Z vite:resolve [31m75.05ms[39m [36mlodash/isString[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/isString.js[22m
+2026-04-19T05:43:20.269Z vite:resolve [33m47.11ms[39m [36m@base-ui/utils/useValueAsRef[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useValueAsRef.js[22m
+2026-04-19T05:43:20.269Z vite:resolve [31m76.60ms[39m [36mlodash/isNumber[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/isNumber.js[22m
+2026-04-19T05:43:20.271Z vite:resolve [31m148.45ms[39m [36m@radix-ui/react-compose-refs[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-compose-refs@1.1.2_react@19.2.5/node_modules/@radix-ui/react-compose-refs/dist/index.mjs[22m
+2026-04-19T05:43:20.272Z vite:resolve [31m108.43ms[39m [36mlodash/isObject[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/isObject.js[22m
+2026-04-19T05:43:20.272Z vite:resolve [31m78.84ms[39m [36mlodash/some[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/some.js[22m
+2026-04-19T05:43:20.285Z vite:resolve [31m67.59ms[39m [36m@floating-ui/utils[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@floating-ui+utils@0.2.11/node_modules/@floating-ui/utils/dist/floating-ui.utils.mjs[22m
+2026-04-19T05:43:20.288Z vite:resolve [31m65.20ms[39m [36m@base-ui/utils/error[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/error.js[22m
+2026-04-19T05:43:20.289Z vite:resolve [31m165.40ms[39m [36m@radix-ui/react-presence[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-presence@1._17c999d8ac4816fab5fe2d6bf335c2cd/node_modules/@radix-ui/react-presence/dist/index.mjs[22m
+2026-04-19T05:43:20.289Z vite:resolve [31m71.78ms[39m [36m@base-ui/utils/useAnimationFrame[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useAnimationFrame.js[22m
+2026-04-19T05:43:20.289Z vite:resolve [31m125.28ms[39m [36mlodash/last[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/last.js[22m
+2026-04-19T05:43:20.289Z vite:resolve [33m45.74ms[39m [36mreact-dom[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-dom@19.2.5_react@19.2.5/node_modules/react-dom/index.js[22m
+2026-04-19T05:43:20.289Z vite:resolve [31m166.28ms[39m [36m@radix-ui/react-use-controllable-state[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-use-controllable-state@1.2.2_react@19.2.5/node_modules/@radix-ui/react-use-controllable-state/dist/index.mjs[22m
+2026-04-19T05:43:20.290Z vite:resolve [31m115.22ms[39m [36m@base-ui/utils/usePreviousValue[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/usePreviousValue.js[22m
+2026-04-19T05:43:20.291Z vite:resolve [31m95.53ms[39m [36mlodash/omit[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/omit.js[22m
+2026-04-19T05:43:20.303Z vite:resolve [31m57.22ms[39m [36m@base-ui/utils/generateId[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/generateId.js[22m
+2026-04-19T05:43:20.304Z vite:resolve [31m60.08ms[39m [36mscheduler[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/scheduler@0.27.0/node_modules/scheduler/index.js[22m
+2026-04-19T05:43:20.304Z vite:resolve [31m57.36ms[39m [36mlodash/max[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/max.js[22m
+2026-04-19T05:43:20.304Z vite:resolve [31m57.49ms[39m [36mlodash/isNaN[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/isNaN.js[22m
+2026-04-19T05:43:20.311Z vite:resolve [31m188.27ms[39m [36mreact-remove-scroll[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-remove-scroll@2.7.2_react@19.2.5/node_modules/react-remove-scroll/dist/es2015/index.js[22m
+2026-04-19T05:43:20.312Z vite:resolve [31m64.77ms[39m [36m@floating-ui/utils/dom[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@floating-ui+utils@0.2.11/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs[22m
+2026-04-19T05:43:20.314Z vite:resolve [31m190.73ms[39m [36m@radix-ui/react-slot[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-slot@1.2.3_react@19.2.5/node_modules/@radix-ui/react-slot/dist/index.mjs[22m
+2026-04-19T05:43:20.316Z vite:resolve [31m67.46ms[39m [36mtiny-invariant[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/tiny-invariant@1.3.3/node_modules/tiny-invariant/dist/esm/tiny-invariant.js[22m
+2026-04-19T05:43:20.316Z vite:resolve [31m138.60ms[39m [36mlodash/first[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/first.js[22m
+2026-04-19T05:43:20.317Z vite:resolve [31m62.86ms[39m [36mlodash/every[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/every.js[22m
+2026-04-19T05:43:20.317Z vite:resolve [31m193.87ms[39m [36m@radix-ui/primitive[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+primitive@1.1.3/node_modules/@radix-ui/primitive/dist/index.mjs[22m
+2026-04-19T05:43:20.317Z vite:resolve [31m63.00ms[39m [36mlodash/mapValues[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/mapValues.js[22m
+2026-04-19T05:43:20.318Z vite:resolve [31m63.39ms[39m [36m@base-ui/utils/mergeCleanups[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/mergeCleanups.js[22m
+2026-04-19T05:43:20.319Z vite:resolve [31m154.88ms[39m [36mset-cookie-parser[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/set-cookie-parser@2.7.2/node_modules/set-cookie-parser/lib/set-cookie.js[22m
+2026-04-19T05:43:20.319Z vite:resolve [31m58.46ms[39m [36mlodash/sumBy[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/sumBy.js[22m
+2026-04-19T05:43:20.319Z vite:resolve [31m58.47ms[39m [36mlodash/min[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/min.js[22m
+2026-04-19T05:43:20.321Z vite:resolve [31m156.43ms[39m [36mcookie[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/cookie@1.1.1/node_modules/cookie/dist/index.js[22m
+2026-04-19T05:43:20.321Z vite:resolve [31m66.09ms[39m [36m@sentry-internal/feedback[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@sentry-internal+feedback@9.47.1/node_modules/@sentry-internal/feedback/build/npm/esm/index.js[22m
+2026-04-19T05:43:20.335Z vite:resolve [31m50.02ms[39m [36m@base-ui/utils/useOnMount[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useOnMount.js[22m
+2026-04-19T05:43:20.348Z vite:resolve [33m43.37ms[39m [36muse-sync-external-store/shim[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/use-sync-external-store@1.6.0_react@19.2.5/node_modules/use-sync-external-store/shim/index.js[22m
+2026-04-19T05:43:20.390Z vite:resolve [31m60.74ms[39m [36m@floating-ui/react-dom[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@floating-ui+react-dom@2.1._74189ac89bce5ef8702b8c46c77aedae/node_modules/@floating-ui/react-dom/dist/floating-ui.react-dom.mjs[22m
+2026-04-19T05:43:20.390Z vite:resolve [31m60.07ms[39m [36mhoist-non-react-statics[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/hoist-non-react-statics@3.3.2/node_modules/hoist-non-react-statics/dist/hoist-non-react-statics.cjs.js[22m
+2026-04-19T05:43:20.391Z vite:resolve [31m57.46ms[39m [36m@base-ui/utils/useScrollLock[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useScrollLock.js[22m
+2026-04-19T05:43:20.393Z vite:resolve [31m88.40ms[39m [36m@sentry-internal/replay-canvas[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@sentry-internal+replay-canvas@9.47.1/node_modules/@sentry-internal/replay-canvas/build/npm/esm/index.js[22m
+2026-04-19T05:43:20.393Z vite:resolve [31m124.69ms[39m [36m@sentry-internal/replay[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@sentry-internal+replay@9.47.1/node_modules/@sentry-internal/replay/build/npm/esm/index.js[22m
+2026-04-19T05:43:20.393Z vite:resolve [33m35.80ms[39m [36mlodash/uniqBy[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/uniqBy.js[22m
+2026-04-19T05:43:20.394Z vite:resolve [33m36.23ms[39m [36mreact-is[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-is@18.3.1/node_modules/react-is/index.js[22m
+2026-04-19T05:43:20.394Z vite:resolve [31m50.72ms[39m [36mdate-fns[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/date-fns@4.1.0/node_modules/date-fns/index.js[22m
+2026-04-19T05:43:20.400Z vite:resolve [33m11.00ms[39m [36mlodash/isPlainObject[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/isPlainObject.js[22m
+2026-04-19T05:43:20.400Z vite:resolve [33m11.40ms[39m [36mlodash/find[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/find.js[22m
+2026-04-19T05:43:20.401Z vite:resolve [33m11.94ms[39m [36mlodash/isBoolean[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/isBoolean.js[22m
+2026-04-19T05:43:20.413Z vite:resolve [33m14.39ms[39m [36md3-shape[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/d3-shape@3.2.0/node_modules/d3-shape/src/index.js[22m
+2026-04-19T05:43:20.413Z vite:resolve [33m14.51ms[39m [36md3-scale[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/d3-scale@4.0.2/node_modules/d3-scale/src/index.js[22m
+2026-04-19T05:43:20.425Z vite:resolve [32m5.56ms[39m [36m@base-ui/utils/useEnhancedClickHandler[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useEnhancedClickHandler.js[22m
+2026-04-19T05:43:20.435Z vite:resolve [32m7.98ms[39m [36mlodash/flatMap[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/flatMap.js[22m
+2026-04-19T05:43:20.439Z vite:resolve [33m13.06ms[39m [36mrecharts-scale[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/recharts-scale@0.4.5/node_modules/recharts-scale/es6/index.js[22m
+2026-04-19T05:43:20.446Z vite:resolve [32m7.95ms[39m [36m@radix-ui/react-use-effect-event[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-use-effect-event@0.0.2_react@19.2.5/node_modules/@radix-ui/react-use-effect-event/dist/index.mjs[22m
+2026-04-19T05:43:20.446Z vite:resolve [32m9.96ms[39m [36m@radix-ui/react-use-layout-effect[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-use-layout-effect@1.1.1_react@19.2.5/node_modules/@radix-ui/react-use-layout-effect/dist/index.mjs[22m
+2026-04-19T05:43:20.447Z vite:resolve [32m8.54ms[39m [36m@radix-ui/react-use-escape-keydown[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-use-escape-keydown@1.1.1_react@19.2.5/node_modules/@radix-ui/react-use-escape-keydown/dist/index.mjs[22m
+2026-04-19T05:43:20.469Z vite:resolve [33m30.20ms[39m [36m@radix-ui/react-use-callback-ref[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@radix-ui+react-use-callback-ref@1.1.1_react@19.2.5/node_modules/@radix-ui/react-use-callback-ref/dist/index.mjs[22m
+2026-04-19T05:43:20.489Z vite:resolve [33m16.92ms[39m [36mprop-types[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/prop-types@15.8.1/node_modules/prop-types/index.js[22m
+2026-04-19T05:43:20.489Z vite:resolve [33m17.08ms[39m [36mreact-transition-group[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-transition-group@4.4._ba1877c5db796164fa35a1de6b056a29/node_modules/react-transition-group/esm/index.js[22m
+2026-04-19T05:43:20.534Z vite:resolve [33m46.41ms[39m [36mfast-equals[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/fast-equals@5.4.0/node_modules/fast-equals/dist/es/index.mjs[22m
+2026-04-19T05:43:20.537Z vite:resolve [32m5.59ms[39m [36m@base-ui/utils/isMouseWithinBounds[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/isMouseWithinBounds.js[22m
+2026-04-19T05:43:20.556Z vite:resolve [33m24.38ms[39m [36meventemitter3[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/eventemitter3@4.0.7/node_modules/eventemitter3/index.js[22m
+2026-04-19T05:43:20.556Z vite:resolve [33m23.73ms[39m [36mdate-fns/locale[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/date-fns@4.1.0/node_modules/date-fns/locale.js[22m
+2026-04-19T05:43:20.557Z vite:resolve [33m26.35ms[39m [36m@floating-ui/dom[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@floating-ui+dom@1.7.6/node_modules/@floating-ui/dom/dist/floating-ui.dom.mjs[22m
+2026-04-19T05:43:20.558Z vite:resolve [33m24.62ms[39m [36m@sentry-internal/browser-utils[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@sentry-internal+browser-utils@9.47.1/node_modules/@sentry-internal/browser-utils/build/esm/index.js[22m
+2026-04-19T05:43:20.571Z vite:resolve [33m46.45ms[39m [36mreact-is[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-is@16.13.1/node_modules/react-is/index.js[22m
+2026-04-19T05:43:20.572Z vite:resolve [33m12.81ms[39m [36mreselect[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/reselect@5.1.1/node_modules/reselect/dist/reselect.mjs[22m
+2026-04-19T05:43:20.572Z vite:resolve [33m12.72ms[39m [36m@base-ui/utils/useInterval[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@base-ui+utils@0.2.7_react-_7a68d1ca602283cb4b89e58ee5fe791e/node_modules/@base-ui/utils/esm/useInterval.js[22m
+2026-04-19T05:43:20.572Z vite:resolve [33m13.37ms[39m [36mlodash/memoize[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/lodash@4.18.1/node_modules/lodash/memoize.js[22m
+2026-04-19T05:43:20.594Z vite:resolve [33m34.64ms[39m [36muse-sync-external-store/shim/with-selector[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/use-sync-external-store@1.6.0_react@19.2.5/node_modules/use-sync-external-store/shim/with-selector.js[22m
+2026-04-19T05:43:20.594Z vite:resolve [33m22.82ms[39m [36mtslib[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/tslib@2.8.1/node_modules/tslib/tslib.es6.mjs[22m
+2026-04-19T05:43:20.675Z vite:resolve [33m24.42ms[39m [36m@floating-ui/core[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@floating-ui+core@1.7.5/node_modules/@floating-ui/core/dist/floating-ui.core.mjs[22m
+2026-04-19T05:43:20.675Z vite:resolve [33m24.40ms[39m [36md3-format[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/d3-format@3.1.2/node_modules/d3-format/src/index.js[22m
+2026-04-19T05:43:20.675Z vite:resolve [33m24.51ms[39m [36md3-array[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/d3-array@3.2.4/node_modules/d3-array/src/index.js[22m
+2026-04-19T05:43:20.676Z vite:resolve [33m25.23ms[39m [36mdecimal.js-light[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/decimal.js-light@2.5.1/node_modules/decimal.js-light/decimal.js[22m
+2026-04-19T05:43:20.707Z vite:resolve [33m32.12ms[39m [36md3-time[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/d3-time@3.1.0/node_modules/d3-time/src/index.js[22m
+2026-04-19T05:43:20.708Z vite:resolve [33m32.30ms[39m [36md3-time-format[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/d3-time-format@4.1.0/node_modules/d3-time-format/src/index.js[22m
+2026-04-19T05:43:20.708Z vite:resolve [33m32.30ms[39m [36muse-callback-ref[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/use-callback-ref@1.3.3_react@19.2.5/node_modules/use-callback-ref/dist/es2015/index.js[22m
+2026-04-19T05:43:20.708Z vite:resolve [33m32.39ms[39m [36mreact-remove-scroll-bar/constants[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-remove-scroll-bar@2.3.8_react@19.2.5/node_modules/react-remove-scroll-bar/dist/es2015/constants.js[22m
+2026-04-19T05:43:20.716Z vite:resolve [33m41.07ms[39m [36md3-interpolate[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/d3-interpolate@3.0.1/node_modules/d3-interpolate/src/index.js[22m
+2026-04-19T05:43:20.754Z vite:resolve [33m47.09ms[39m [36m@babel/runtime/helpers/esm/inheritsLoose[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@babel+runtime@7.29.2/node_modules/@babel/runtime/helpers/esm/inheritsLoose.js[22m
+2026-04-19T05:43:20.754Z vite:resolve [33m47.64ms[39m [36m@babel/runtime/helpers/esm/extends[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@babel+runtime@7.29.2/node_modules/@babel/runtime/helpers/esm/extends.js[22m
+2026-04-19T05:43:20.754Z vite:resolve [33m47.49ms[39m [36m@babel/runtime/helpers/esm/objectWithoutPropertiesLoose[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@babel+runtime@7.29.2/node_modules/@babel/runtime/helpers/esm/objectWithoutPropertiesLoose.js[22m
+2026-04-19T05:43:20.755Z vite:resolve [33m47.65ms[39m [36m@babel/runtime/helpers/esm/assertThisInitialized[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/@babel+runtime@7.29.2/node_modules/@babel/runtime/helpers/esm/assertThisInitialized.js[22m
+2026-04-19T05:43:20.756Z vite:resolve [33m48.69ms[39m [36mobject-assign[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/object-assign@4.1.1/node_modules/object-assign/index.js[22m
+2026-04-19T05:43:20.756Z vite:resolve [33m49.66ms[39m [36muse-sidecar[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/use-sidecar@1.1.3_react@19.2.5/node_modules/use-sidecar/dist/es2015/index.js[22m
+2026-04-19T05:43:20.756Z vite:resolve [33m49.32ms[39m [36mdom-helpers/addClass[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/dom-helpers@5.2.1/node_modules/dom-helpers/esm/addClass.js[22m
+2026-04-19T05:43:20.756Z vite:resolve [33m49.24ms[39m [36mdom-helpers/removeClass[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/dom-helpers@5.2.1/node_modules/dom-helpers/esm/removeClass.js[22m
+2026-04-19T05:43:20.788Z vite:resolve [33m32.81ms[39m [36muse-sync-external-store/shim[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/use-sync-external-store@1.6.0_react@19.2.5/node_modules/use-sync-external-store/shim/index.js[22m
+2026-04-19T05:43:20.809Z vite:resolve [31m53.60ms[39m [36md3-path[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/d3-path@3.1.0/node_modules/d3-path/src/index.js[22m
+2026-04-19T05:43:20.866Z vite:resolve [31m78.42ms[39m [36minternmap[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/internmap@2.0.3/node_modules/internmap/src/index.js[22m
+2026-04-19T05:43:20.876Z vite:resolve [32m9.39ms[39m [36mreact-remove-scroll-bar[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-remove-scroll-bar@2.3.8_react@19.2.5/node_modules/react-remove-scroll-bar/dist/es2015/index.js[22m
+2026-04-19T05:43:20.876Z vite:resolve [32m9.64ms[39m [36md3-color[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/d3-color@3.1.0/node_modules/d3-color/src/index.js[22m
+2026-04-19T05:43:20.886Z vite:resolve [33m23.32ms[39m [36mreact-style-singleton[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/react-style-singleton@2.2.3_react@19.2.5/node_modules/react-style-singleton/dist/es2015/index.js[22m
+[2m1:43:20 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [optimizer] bundling dependencies...
+2026-04-19T05:43:20.994Z vite:resolve [32m5.53ms[39m [36mdetect-node-es[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/detect-node-es@1.1.0/node_modules/detect-node-es/esm/browser.js[22m
+2026-04-19T05:43:21.001Z vite:resolve [32m9.11ms[39m [36mget-nonce[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.pnpm/get-nonce@1.0.1/node_modules/get-nonce/dist/es2015/index.js[22m
+2026-04-19T05:43:23.125Z vite:deps Dependencies bundled in 3233.59ms
+2026-04-19T05:43:23.125Z vite:deps [32mcreating _metadata.json in C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps_temp_3aa44535[39m
+2026-04-19T05:43:23.136Z vite:deps [32mrenaming C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps_temp_3aa44535 to C:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps[39m
+
+  [32m[1mVITE[22m v8.0.8[39m  [2mready in [0m[1m4084[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5199[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+2026-04-19T05:43:23.551Z vite:resolve [32m4.50ms[39m [36m/src/main.tsx[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/main.tsx[22m
+2026-04-19T05:43:23.556Z vite:load [32m3.73ms[39m [fs] [2m/src/main.tsx[22m
+2026-04-19T05:43:24.362Z vite:resolve [32m0.63ms[39m [36mreact[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react.js?v=6a4f0687[22m
+2026-04-19T05:43:24.363Z vite:import-analysis /node_modules/.vite/deps/react.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.366Z vite:resolve [32m4.31ms[39m [36mreact-dom/client[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react-dom_client.js?v=6a4f0687[22m
+2026-04-19T05:43:24.367Z vite:import-analysis /node_modules/.vite/deps/react-dom_client.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.367Z vite:resolve [32m5.17ms[39m [36mreact/jsx-dev-runtime[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.367Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.384Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react.js[39m
+2026-04-19T05:43:24.384Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react-dom_client.js[39m
+2026-04-19T05:43:24.385Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react_jsx-dev-runtime.js[39m
+2026-04-19T05:43:24.385Z vite:resolve [33m22.84ms[39m [36m./app[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/app.tsx[22m
+2026-04-19T05:43:24.386Z vite:import-analysis [33m25.04ms[39m [2m[4 imports rewritten] [2msrc/main.tsx[22m[2m[22m
+2026-04-19T05:43:24.389Z vite:transform [31m832.26ms[39m [2m/src/main.tsx[22m
+2026-04-19T05:43:24.390Z vite:time [31m847.18ms[39m [2m/src/main.tsx[22m
+2026-04-19T05:43:24.395Z vite:load [33m27.65ms[39m [plugin] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.396Z vite:load [33m29.50ms[39m [plugin] [2m/node_modules/.vite/deps/react.js?v=6a4f0687[22m
+2026-04-19T05:43:24.396Z vite:load [33m29.40ms[39m [plugin] [2m/node_modules/.vite/deps/react-dom_client.js?v=6a4f0687[22m
+2026-04-19T05:43:24.406Z vite:resolve [32m3.33ms[39m [36m./react-DOFghJpM.js[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react-DOFghJpM.js?v=6a4f0687[22m
+2026-04-19T05:43:24.406Z vite:import-analysis [32m4.08ms[39m [2m[1 imports rewritten] [2mnode_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.406Z vite:transform [33m10.94ms[39m [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.407Z vite:import-analysis [32m4.40ms[39m [2m[1 imports rewritten] [2mnode_modules/.vite/deps/react.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.407Z vite:transform [33m11.34ms[39m [2m/node_modules/.vite/deps/react.js?v=6a4f0687[22m
+2026-04-19T05:43:24.410Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react-DOFghJpM.js[39m
+2026-04-19T05:43:24.410Z vite:load [33m24.07ms[39m [fs] [2m/src/app.tsx[22m
+2026-04-19T05:43:24.466Z vite:resolve [32m0.66ms[39m [36m./react-dom.js[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react-dom.js?v=6a4f0687[22m
+2026-04-19T05:43:24.466Z vite:import-analysis [33m13.34ms[39m [2m[2 imports rewritten] [2mnode_modules/.vite/deps/react-dom_client.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.466Z vite:transform [31m69.65ms[39m [2m/node_modules/.vite/deps/react-dom_client.js?v=6a4f0687[22m
+2026-04-19T05:43:24.474Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react-dom.js[39m
+2026-04-19T05:43:24.477Z vite:load [31m71.41ms[39m [plugin] [2m/node_modules/.vite/deps/react-DOFghJpM.js?v=6a4f0687[22m
+2026-04-19T05:43:24.478Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.479Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.479Z vite:resolve [32m2.86ms[39m [36mreact-router[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react-router.js?v=6a4f0687[22m
+2026-04-19T05:43:24.483Z vite:load [32m5.02ms[39m [plugin] [2m/@react-refresh[22m
+2026-04-19T05:43:24.483Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react-router.js[39m
+2026-04-19T05:43:24.485Z vite:resolve [32m8.68ms[39m [36m./pages/page5[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page5.tsx[22m
+2026-04-19T05:43:24.485Z vite:resolve [32m9.04ms[39m [36m./pages/page9[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page9.tsx[22m
+2026-04-19T05:43:24.485Z vite:resolve [32m9.31ms[39m [36m./pages/page6[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page6.tsx[22m
+2026-04-19T05:43:24.486Z vite:resolve [32m9.47ms[39m [36m./pages/page7[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page7.tsx[22m
+2026-04-19T05:43:24.486Z vite:resolve [32m9.74ms[39m [36m./pages/page4[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page4.tsx[22m
+2026-04-19T05:43:24.486Z vite:resolve [32m9.95ms[39m [36m./pages/page3[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page3.tsx[22m
+2026-04-19T05:43:24.486Z vite:resolve [33m10.19ms[39m [36m./pages/page2[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page2.tsx[22m
+2026-04-19T05:43:24.487Z vite:resolve [33m10.48ms[39m [36m./pages/page1[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page1.tsx[22m
+2026-04-19T05:43:24.487Z vite:resolve [33m10.37ms[39m [36m./pages/page18[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page18.tsx[22m
+2026-04-19T05:43:24.487Z vite:resolve [33m10.48ms[39m [36m./pages/page21[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page21.tsx[22m
+2026-04-19T05:43:24.487Z vite:resolve [33m10.85ms[39m [36m./pages/page10[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page10.tsx[22m
+2026-04-19T05:43:24.487Z vite:resolve [33m10.70ms[39m [36m./pages/page27[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page27.tsx[22m
+2026-04-19T05:43:24.487Z vite:resolve [33m11.01ms[39m [36m./pages/page19[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page19.tsx[22m
+2026-04-19T05:43:24.488Z vite:resolve [33m10.93ms[39m [36m./pages/page31[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page31.tsx[22m
+2026-04-19T05:43:24.488Z vite:load [33m21.98ms[39m [plugin] [2m/node_modules/.vite/deps/react-dom.js?v=6a4f0687[22m
+2026-04-19T05:43:24.488Z vite:resolve [33m11.61ms[39m [36m./pages/page22[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page22.tsx[22m
+2026-04-19T05:43:24.488Z vite:resolve [33m12.02ms[39m [36m./pages/page11[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page11.tsx[22m
+2026-04-19T05:43:24.488Z vite:resolve [33m12.08ms[39m [36m./pages/page15[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page15.tsx[22m
+2026-04-19T05:43:24.489Z vite:resolve [33m11.79ms[39m [36m./pages/page36[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page36.tsx[22m
+2026-04-19T05:43:24.489Z vite:resolve [33m11.96ms[39m [36m./pages/page35[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page35.tsx[22m
+2026-04-19T05:43:24.489Z vite:resolve [33m12.46ms[39m [36m./pages/page20[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page20.tsx[22m
+2026-04-19T05:43:24.489Z vite:resolve [33m12.39ms[39m [36m./pages/page32[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page32.tsx[22m
+2026-04-19T05:43:24.489Z vite:resolve [33m12.71ms[39m [36m./pages/page23[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page23.tsx[22m
+2026-04-19T05:43:24.489Z vite:resolve [33m13.16ms[39m [36m./pages/page8[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page8.tsx[22m
+2026-04-19T05:43:24.490Z vite:resolve [33m13.22ms[39m [36m./pages/page12[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page12.tsx[22m
+2026-04-19T05:43:24.490Z vite:resolve [33m13.29ms[39m [36m./pages/page16[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page16.tsx[22m
+2026-04-19T05:43:24.490Z vite:resolve [33m13.24ms[39m [36m./pages/page25[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page25.tsx[22m
+2026-04-19T05:43:24.490Z vite:resolve [33m13.32ms[39m [36m./pages/page28[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page28.tsx[22m
+2026-04-19T05:43:24.490Z vite:resolve [33m13.24ms[39m [36m./pages/page37[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page37.tsx[22m
+2026-04-19T05:43:24.490Z vite:resolve [33m13.81ms[39m [36m./pages/page17[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page17.tsx[22m
+2026-04-19T05:43:24.491Z vite:resolve [33m13.87ms[39m [36m./pages/page30[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page30.tsx[22m
+2026-04-19T05:43:24.491Z vite:resolve [33m14.14ms[39m [36m./pages/page24[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page24.tsx[22m
+2026-04-19T05:43:24.491Z vite:resolve [33m14.71ms[39m [36m./pages/page14[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page14.tsx[22m
+2026-04-19T05:43:24.491Z vite:resolve [33m14.45ms[39m [36m./pages/page44[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page44.tsx[22m
+2026-04-19T05:43:24.492Z vite:resolve [33m14.44ms[39m [36m./pages/page49[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page49.tsx[22m
+2026-04-19T05:43:24.492Z vite:resolve [33m14.68ms[39m [36m./pages/page47[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page47.tsx[22m
+2026-04-19T05:43:24.492Z vite:resolve [33m14.69ms[39m [36m./pages/page50[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page50.tsx[22m
+2026-04-19T05:43:24.492Z vite:resolve [33m15.40ms[39m [36m./pages/page26[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page26.tsx[22m
+2026-04-19T05:43:24.492Z vite:resolve [33m15.27ms[39m [36m./pages/page38[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page38.tsx[22m
+2026-04-19T05:43:24.492Z vite:resolve [33m15.26ms[39m [36m./pages/page45[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page45.tsx[22m
+2026-04-19T05:43:24.492Z vite:resolve [33m15.47ms[39m [36m./pages/page41[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page41.tsx[22m
+2026-04-19T05:43:24.493Z vite:resolve [33m16.20ms[39m [36m./pages/page13[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page13.tsx[22m
+2026-04-19T05:43:24.493Z vite:resolve [33m15.73ms[39m [36m./pages/page42[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page42.tsx[22m
+2026-04-19T05:43:24.493Z vite:resolve [33m16.25ms[39m [36m./pages/page29[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page29.tsx[22m
+2026-04-19T05:43:24.493Z vite:resolve [33m15.94ms[39m [36m./pages/page48[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page48.tsx[22m
+2026-04-19T05:43:24.493Z vite:resolve [33m16.34ms[39m [36m./pages/page39[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page39.tsx[22m
+2026-04-19T05:43:24.493Z vite:resolve [33m16.46ms[39m [36m./pages/page40[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page40.tsx[22m
+2026-04-19T05:43:24.493Z vite:resolve [33m16.74ms[39m [36m./pages/page33[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page33.tsx[22m
+2026-04-19T05:43:24.494Z vite:resolve [33m16.60ms[39m [36m./pages/page46[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page46.tsx[22m
+2026-04-19T05:43:24.494Z vite:resolve [33m16.79ms[39m [36m./pages/page43[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page43.tsx[22m
+2026-04-19T05:43:24.494Z vite:resolve [33m17.12ms[39m [36m./pages/page34[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/src/pages/page34.tsx[22m
+2026-04-19T05:43:24.494Z vite:hmr [self-accepts] [2msrc/app.tsx[22m
+2026-04-19T05:43:24.495Z vite:import-analysis [33m20.37ms[39m [2m[53 imports rewritten] [2msrc/app.tsx[22m[2m[22m
+2026-04-19T05:43:24.501Z vite:transform [31m90.96ms[39m [2m/src/app.tsx[22m
+2026-04-19T05:43:24.503Z vite:import-analysis [32m0.56ms[39m [2m[no imports] [2mnode_modules/.vite/deps/react-DOFghJpM.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.503Z vite:transform [33m25.64ms[39m[2m [skipped] [2m/node_modules/.vite/deps/react-DOFghJpM.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.506Z vite:import-analysis [32m0.60ms[39m [2m[0 imports rewritten] [2m/@react-refresh[22m[2m[22m
+2026-04-19T05:43:24.507Z vite:transform [33m23.42ms[39m [2m/@react-refresh[22m
+2026-04-19T05:43:24.508Z vite:load [33m28.64ms[39m [plugin] [2m/node_modules/.vite/deps/react-router.js?v=6a4f0687[22m
+2026-04-19T05:43:24.515Z vite:cache [memory] [2m/node_modules/.vite/deps/react-DOFghJpM.js?v=6a4f0687[22m
+2026-04-19T05:43:24.515Z vite:import-analysis [32m3.97ms[39m [2m[1 imports rewritten] [2mnode_modules/.vite/deps/react-dom.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.515Z vite:transform [33m27.15ms[39m [2m/node_modules/.vite/deps/react-dom.js?v=6a4f0687[22m
+2026-04-19T05:43:24.533Z vite:cache [memory] [2m/node_modules/.vite/deps/react-DOFghJpM.js?v=6a4f0687[22m
+2026-04-19T05:43:24.533Z vite:hmr [detected api usage] [2mnode_modules/.vite/deps/react-router.js?v=6a4f0687[22m
+2026-04-19T05:43:24.534Z vite:import-analysis [33m11.16ms[39m [2m[1 imports rewritten] [2mnode_modules/.vite/deps/react-router.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.534Z vite:transform [33m26.61ms[39m [2m/node_modules/.vite/deps/react-router.js?v=6a4f0687[22m
+2026-04-19T05:43:24.541Z vite:load [31m55.21ms[39m [fs] [2m/src/pages/page9.tsx[22m
+2026-04-19T05:43:24.563Z vite:load [31m77.91ms[39m [fs] [2m/src/pages/page5.tsx[22m
+2026-04-19T05:43:24.571Z vite:load [31m85.62ms[39m [fs] [2m/src/pages/page6.tsx[22m
+2026-04-19T05:43:24.579Z vite:load [31m93.54ms[39m [fs] [2m/src/pages/page7.tsx[22m
+2026-04-19T05:43:24.588Z vite:load [31m102.14ms[39m [fs] [2m/src/pages/page3.tsx[22m
+2026-04-19T05:43:24.595Z vite:load [31m109.03ms[39m [fs] [2m/src/pages/page4.tsx[22m
+2026-04-19T05:43:24.601Z vite:load [31m114.43ms[39m [fs] [2m/src/pages/page2.tsx[22m
+2026-04-19T05:43:24.608Z vite:load [31m120.88ms[39m [fs] [2m/src/pages/page1.tsx[22m
+2026-04-19T05:43:24.615Z vite:load [31m127.80ms[39m [fs] [2m/src/pages/page21.tsx[22m
+2026-04-19T05:43:24.622Z vite:load [31m134.17ms[39m [fs] [2m/src/pages/page27.tsx[22m
+2026-04-19T05:43:24.629Z vite:load [31m142.08ms[39m [fs] [2m/src/pages/page18.tsx[22m
+2026-04-19T05:43:24.636Z vite:load [31m148.61ms[39m [fs] [2m/src/pages/page10.tsx[22m
+2026-04-19T05:43:24.641Z vite:load [31m153.14ms[39m [fs] [2m/src/pages/page22.tsx[22m
+2026-04-19T05:43:24.647Z vite:load [31m159.02ms[39m [fs] [2m/src/pages/page11.tsx[22m
+2026-04-19T05:43:24.654Z vite:load [31m166.44ms[39m [fs] [2m/src/pages/page31.tsx[22m
+2026-04-19T05:43:24.660Z vite:load [31m172.49ms[39m [fs] [2m/src/pages/page19.tsx[22m
+2026-04-19T05:43:24.671Z vite:load [31m182.87ms[39m [fs] [2m/src/pages/page15.tsx[22m
+2026-04-19T05:43:24.677Z vite:load [31m187.84ms[39m [fs] [2m/src/pages/page35.tsx[22m
+2026-04-19T05:43:24.682Z vite:load [31m193.28ms[39m [fs] [2m/src/pages/page20.tsx[22m
+2026-04-19T05:43:24.688Z vite:load [31m199.65ms[39m [fs] [2m/src/pages/page36.tsx[22m
+2026-04-19T05:43:24.693Z vite:load [31m204.06ms[39m [fs] [2m/src/pages/page32.tsx[22m
+2026-04-19T05:43:24.698Z vite:load [31m208.19ms[39m [fs] [2m/src/pages/page8.tsx[22m
+2026-04-19T05:43:24.702Z vite:load [31m212.50ms[39m [fs] [2m/src/pages/page12.tsx[22m
+2026-04-19T05:43:24.706Z vite:load [31m216.99ms[39m [fs] [2m/src/pages/page23.tsx[22m
+2026-04-19T05:43:24.711Z vite:load [31m220.75ms[39m [fs] [2m/src/pages/page16.tsx[22m
+2026-04-19T05:43:24.714Z vite:load [31m223.98ms[39m [fs] [2m/src/pages/page25.tsx[22m
+2026-04-19T05:43:24.717Z vite:load [31m227.43ms[39m [fs] [2m/src/pages/page28.tsx[22m
+2026-04-19T05:43:24.722Z vite:load [31m232.18ms[39m [fs] [2m/src/pages/page37.tsx[22m
+2026-04-19T05:43:24.727Z vite:load [31m236.58ms[39m [fs] [2m/src/pages/page17.tsx[22m
+2026-04-19T05:43:24.731Z vite:load [31m240.60ms[39m [fs] [2m/src/pages/page30.tsx[22m
+2026-04-19T05:43:24.736Z vite:load [31m245.29ms[39m [fs] [2m/src/pages/page24.tsx[22m
+2026-04-19T05:43:24.741Z vite:load [31m249.59ms[39m [fs] [2m/src/pages/page44.tsx[22m
+2026-04-19T05:43:24.746Z vite:load [31m254.18ms[39m [fs] [2m/src/pages/page49.tsx[22m
+2026-04-19T05:43:24.750Z vite:load [31m259.27ms[39m [fs] [2m/src/pages/page14.tsx[22m
+2026-04-19T05:43:24.755Z vite:load [31m263.24ms[39m [fs] [2m/src/pages/page50.tsx[22m
+2026-04-19T05:43:24.759Z vite:load [31m267.29ms[39m [fs] [2m/src/pages/page47.tsx[22m
+2026-04-19T05:43:24.762Z vite:load [31m270.22ms[39m [fs] [2m/src/pages/page26.tsx[22m
+2026-04-19T05:43:24.765Z vite:load [31m273.27ms[39m [fs] [2m/src/pages/page38.tsx[22m
+2026-04-19T05:43:24.770Z vite:load [31m277.34ms[39m [fs] [2m/src/pages/page45.tsx[22m
+2026-04-19T05:43:24.773Z vite:load [31m280.32ms[39m [fs] [2m/src/pages/page13.tsx[22m
+2026-04-19T05:43:24.776Z vite:load [31m283.76ms[39m [fs] [2m/src/pages/page41.tsx[22m
+2026-04-19T05:43:24.781Z vite:load [31m287.65ms[39m [fs] [2m/src/pages/page48.tsx[22m
+2026-04-19T05:43:24.786Z vite:load [31m293.47ms[39m [fs] [2m/src/pages/page42.tsx[22m
+2026-04-19T05:43:24.802Z vite:load [31m309.26ms[39m [fs] [2m/src/pages/page29.tsx[22m
+2026-04-19T05:43:24.806Z vite:load [31m312.42ms[39m [fs] [2m/src/pages/page39.tsx[22m
+2026-04-19T05:43:24.808Z vite:load [31m315.04ms[39m [fs] [2m/src/pages/page40.tsx[22m
+2026-04-19T05:43:24.813Z vite:load [31m318.85ms[39m [fs] [2m/src/pages/page46.tsx[22m
+2026-04-19T05:43:24.817Z vite:load [31m323.32ms[39m [fs] [2m/src/pages/page33.tsx[22m
+2026-04-19T05:43:24.820Z vite:load [31m326.40ms[39m [fs] [2m/src/pages/page43.tsx[22m
+2026-04-19T05:43:24.823Z vite:load [31m328.55ms[39m [fs] [2m/src/pages/page34.tsx[22m
+2026-04-19T05:43:24.828Z vite:cache [memory] [2m/src/app.tsx[22m
+2026-04-19T05:43:24.829Z vite:time [32m0.57ms[39m [2m/src/app.tsx[22m
+2026-04-19T05:43:24.891Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.891Z vite:resolve [33m12.98ms[39m [36mdate-fns[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/date-fns.js?v=6a4f0687[22m
+2026-04-19T05:43:24.892Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.892Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.892Z vite:resolve [33m13.91ms[39m [36mclass-variance-authority[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/class-variance-authority.js?v=6a4f0687[22m
+2026-04-19T05:43:24.892Z vite:resolve [33m14.19ms[39m [36mclsx[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/clsx.js?v=6a4f0687[22m
+2026-04-19T05:43:24.893Z vite:resolve [33m14.41ms[39m [36mtailwind-merge[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/tailwind-merge.js?v=6a4f0687[22m
+2026-04-19T05:43:24.893Z vite:resolve [33m14.59ms[39m [36mrecharts[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/recharts.js?v=6a4f0687[22m
+2026-04-19T05:43:24.893Z vite:resolve [33m14.75ms[39m [36mlucide-react[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/lucide-react.js?v=6a4f0687[22m
+2026-04-19T05:43:24.893Z vite:resolve [33m14.91ms[39m [36mreact-json-view-lite[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react-json-view-lite.js?v=6a4f0687[22m
+2026-04-19T05:43:24.893Z vite:hmr [self-accepts] [2msrc/pages/page9.tsx[22m
+2026-04-19T05:43:24.893Z vite:import-analysis [33m15.61ms[39m [2m[9 imports rewritten] [2msrc/pages/page9.tsx[22m[2m[22m
+2026-04-19T05:43:24.894Z vite:transform [31m353.36ms[39m [2m/src/pages/page9.tsx[22m
+2026-04-19T05:43:24.895Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.895Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.895Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.896Z vite:hmr [self-accepts] [2msrc/pages/page5.tsx[22m
+2026-04-19T05:43:24.896Z vite:import-analysis [33m17.39ms[39m [2m[9 imports rewritten] [2msrc/pages/page5.tsx[22m[2m[22m
+2026-04-19T05:43:24.896Z vite:transform [31m332.94ms[39m [2m/src/pages/page5.tsx[22m
+2026-04-19T05:43:24.896Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.896Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.897Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.897Z vite:hmr [self-accepts] [2msrc/pages/page6.tsx[22m
+2026-04-19T05:43:24.897Z vite:import-analysis [33m18.70ms[39m [2m[9 imports rewritten] [2msrc/pages/page6.tsx[22m[2m[22m
+2026-04-19T05:43:24.898Z vite:transform [31m326.68ms[39m [2m/src/pages/page6.tsx[22m
+2026-04-19T05:43:24.898Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.898Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.899Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.899Z vite:hmr [self-accepts] [2msrc/pages/page7.tsx[22m
+2026-04-19T05:43:24.899Z vite:import-analysis [33m20.35ms[39m [2m[9 imports rewritten] [2msrc/pages/page7.tsx[22m[2m[22m
+2026-04-19T05:43:24.900Z vite:transform [31m320.27ms[39m [2m/src/pages/page7.tsx[22m
+2026-04-19T05:43:24.900Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.900Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.901Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.901Z vite:hmr [self-accepts] [2msrc/pages/page3.tsx[22m
+2026-04-19T05:43:24.901Z vite:import-analysis [33m22.12ms[39m [2m[9 imports rewritten] [2msrc/pages/page3.tsx[22m[2m[22m
+2026-04-19T05:43:24.902Z vite:transform [31m313.16ms[39m [2m/src/pages/page3.tsx[22m
+2026-04-19T05:43:24.902Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.902Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.902Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.903Z vite:hmr [self-accepts] [2msrc/pages/page4.tsx[22m
+2026-04-19T05:43:24.903Z vite:import-analysis [33m23.94ms[39m [2m[9 imports rewritten] [2msrc/pages/page4.tsx[22m[2m[22m
+2026-04-19T05:43:24.904Z vite:transform [31m308.64ms[39m [2m/src/pages/page4.tsx[22m
+2026-04-19T05:43:24.904Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.904Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.905Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.905Z vite:hmr [self-accepts] [2msrc/pages/page2.tsx[22m
+2026-04-19T05:43:24.905Z vite:import-analysis [33m25.62ms[39m [2m[9 imports rewritten] [2msrc/pages/page2.tsx[22m[2m[22m
+2026-04-19T05:43:24.906Z vite:transform [31m304.82ms[39m [2m/src/pages/page2.tsx[22m
+2026-04-19T05:43:24.906Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.906Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.906Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.907Z vite:hmr [self-accepts] [2msrc/pages/page1.tsx[22m
+2026-04-19T05:43:24.907Z vite:import-analysis [33m27.31ms[39m [2m[9 imports rewritten] [2msrc/pages/page1.tsx[22m[2m[22m
+2026-04-19T05:43:24.908Z vite:transform [31m299.94ms[39m [2m/src/pages/page1.tsx[22m
+2026-04-19T05:43:24.908Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.908Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.908Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.909Z vite:hmr [self-accepts] [2msrc/pages/page21.tsx[22m
+2026-04-19T05:43:24.909Z vite:import-analysis [33m29.08ms[39m [2m[9 imports rewritten] [2msrc/pages/page21.tsx[22m[2m[22m
+2026-04-19T05:43:24.910Z vite:transform [31m294.56ms[39m [2m/src/pages/page21.tsx[22m
+2026-04-19T05:43:24.910Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.910Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.910Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.911Z vite:hmr [self-accepts] [2msrc/pages/page27.tsx[22m
+2026-04-19T05:43:24.912Z vite:import-analysis [33m31.04ms[39m [2m[9 imports rewritten] [2msrc/pages/page27.tsx[22m[2m[22m
+2026-04-19T05:43:24.912Z vite:transform [31m290.52ms[39m [2m/src/pages/page27.tsx[22m
+2026-04-19T05:43:24.912Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.913Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.913Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.913Z vite:hmr [self-accepts] [2msrc/pages/page18.tsx[22m
+2026-04-19T05:43:24.913Z vite:import-analysis [33m32.73ms[39m [2m[9 imports rewritten] [2msrc/pages/page18.tsx[22m[2m[22m
+2026-04-19T05:43:24.914Z vite:transform [31m284.51ms[39m [2m/src/pages/page18.tsx[22m
+2026-04-19T05:43:24.914Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.914Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.914Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.915Z vite:hmr [self-accepts] [2msrc/pages/page10.tsx[22m
+2026-04-19T05:43:24.915Z vite:import-analysis [33m34.20ms[39m [2m[9 imports rewritten] [2msrc/pages/page10.tsx[22m[2m[22m
+2026-04-19T05:43:24.915Z vite:transform [31m279.47ms[39m [2m/src/pages/page10.tsx[22m
+2026-04-19T05:43:24.916Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.916Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.916Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.917Z vite:hmr [self-accepts] [2msrc/pages/page22.tsx[22m
+2026-04-19T05:43:24.917Z vite:import-analysis [33m35.83ms[39m [2m[9 imports rewritten] [2msrc/pages/page22.tsx[22m[2m[22m
+2026-04-19T05:43:24.917Z vite:transform [31m275.54ms[39m [2m/src/pages/page22.tsx[22m
+2026-04-19T05:43:24.917Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.918Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.919Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.919Z vite:hmr [self-accepts] [2msrc/pages/page11.tsx[22m
+2026-04-19T05:43:24.920Z vite:import-analysis [33m38.35ms[39m [2m[9 imports rewritten] [2msrc/pages/page11.tsx[22m[2m[22m
+2026-04-19T05:43:24.920Z vite:transform [31m272.30ms[39m [2m/src/pages/page11.tsx[22m
+2026-04-19T05:43:24.920Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.920Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.920Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.921Z vite:hmr [self-accepts] [2msrc/pages/page31.tsx[22m
+2026-04-19T05:43:24.921Z vite:import-analysis [33m39.61ms[39m [2m[9 imports rewritten] [2msrc/pages/page31.tsx[22m[2m[22m
+2026-04-19T05:43:24.921Z vite:transform [31m267.08ms[39m [2m/src/pages/page31.tsx[22m
+2026-04-19T05:43:24.922Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.922Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.922Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.923Z vite:hmr [self-accepts] [2msrc/pages/page19.tsx[22m
+2026-04-19T05:43:24.923Z vite:import-analysis [33m40.92ms[39m [2m[9 imports rewritten] [2msrc/pages/page19.tsx[22m[2m[22m
+2026-04-19T05:43:24.923Z vite:transform [31m262.83ms[39m [2m/src/pages/page19.tsx[22m
+2026-04-19T05:43:24.923Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.923Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.924Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.924Z vite:hmr [self-accepts] [2msrc/pages/page35.tsx[22m
+2026-04-19T05:43:24.924Z vite:import-analysis [33m42.39ms[39m [2m[9 imports rewritten] [2msrc/pages/page35.tsx[22m[2m[22m
+2026-04-19T05:43:24.925Z vite:transform [31m248.09ms[39m [2m/src/pages/page35.tsx[22m
+2026-04-19T05:43:24.926Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.926Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.926Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.927Z vite:hmr [self-accepts] [2msrc/pages/page20.tsx[22m
+2026-04-19T05:43:24.927Z vite:import-analysis [33m44.50ms[39m [2m[9 imports rewritten] [2msrc/pages/page20.tsx[22m[2m[22m
+2026-04-19T05:43:24.927Z vite:transform [31m244.46ms[39m [2m/src/pages/page20.tsx[22m
+2026-04-19T05:43:24.927Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.927Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.927Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.928Z vite:hmr [self-accepts] [2msrc/pages/page15.tsx[22m
+2026-04-19T05:43:24.928Z vite:import-analysis [33m45.52ms[39m [2m[9 imports rewritten] [2msrc/pages/page15.tsx[22m[2m[22m
+2026-04-19T05:43:24.928Z vite:transform [31m256.55ms[39m [2m/src/pages/page15.tsx[22m
+2026-04-19T05:43:24.928Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.928Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.929Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.929Z vite:hmr [self-accepts] [2msrc/pages/page36.tsx[22m
+2026-04-19T05:43:24.929Z vite:import-analysis [33m46.53ms[39m [2m[9 imports rewritten] [2msrc/pages/page36.tsx[22m[2m[22m
+2026-04-19T05:43:24.929Z vite:transform [31m240.90ms[39m [2m/src/pages/page36.tsx[22m
+2026-04-19T05:43:24.930Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.930Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.930Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.930Z vite:hmr [self-accepts] [2msrc/pages/page32.tsx[22m
+2026-04-19T05:43:24.930Z vite:import-analysis [33m47.56ms[39m [2m[9 imports rewritten] [2msrc/pages/page32.tsx[22m[2m[22m
+2026-04-19T05:43:24.931Z vite:transform [31m237.32ms[39m [2m/src/pages/page32.tsx[22m
+2026-04-19T05:43:24.931Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.931Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.931Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.932Z vite:hmr [self-accepts] [2msrc/pages/page8.tsx[22m
+2026-04-19T05:43:24.932Z vite:import-analysis [33m48.91ms[39m [2m[9 imports rewritten] [2msrc/pages/page8.tsx[22m[2m[22m
+2026-04-19T05:43:24.932Z vite:transform [31m234.55ms[39m [2m/src/pages/page8.tsx[22m
+2026-04-19T05:43:24.933Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.933Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.933Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.933Z vite:hmr [self-accepts] [2msrc/pages/page12.tsx[22m
+2026-04-19T05:43:24.934Z vite:import-analysis [31m50.40ms[39m [2m[9 imports rewritten] [2msrc/pages/page12.tsx[22m[2m[22m
+2026-04-19T05:43:24.934Z vite:transform [31m231.79ms[39m [2m/src/pages/page12.tsx[22m
+2026-04-19T05:43:24.935Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.935Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.935Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.936Z vite:hmr [self-accepts] [2msrc/pages/page23.tsx[22m
+2026-04-19T05:43:24.936Z vite:import-analysis [31m52.52ms[39m [2m[9 imports rewritten] [2msrc/pages/page23.tsx[22m[2m[22m
+2026-04-19T05:43:24.936Z vite:transform [31m229.78ms[39m [2m/src/pages/page23.tsx[22m
+2026-04-19T05:43:24.936Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.937Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.937Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.937Z vite:hmr [self-accepts] [2msrc/pages/page16.tsx[22m
+2026-04-19T05:43:24.937Z vite:import-analysis [31m53.76ms[39m [2m[9 imports rewritten] [2msrc/pages/page16.tsx[22m[2m[22m
+2026-04-19T05:43:24.938Z vite:transform [31m226.96ms[39m [2m/src/pages/page16.tsx[22m
+2026-04-19T05:43:24.938Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.938Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.938Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.939Z vite:hmr [self-accepts] [2msrc/pages/page25.tsx[22m
+2026-04-19T05:43:24.939Z vite:import-analysis [31m55.00ms[39m [2m[9 imports rewritten] [2msrc/pages/page25.tsx[22m[2m[22m
+2026-04-19T05:43:24.939Z vite:transform [31m225.22ms[39m [2m/src/pages/page25.tsx[22m
+2026-04-19T05:43:24.939Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.940Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.940Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.940Z vite:hmr [self-accepts] [2msrc/pages/page28.tsx[22m
+2026-04-19T05:43:24.940Z vite:import-analysis [31m56.07ms[39m [2m[9 imports rewritten] [2msrc/pages/page28.tsx[22m[2m[22m
+2026-04-19T05:43:24.940Z vite:transform [31m222.90ms[39m [2m/src/pages/page28.tsx[22m
+2026-04-19T05:43:24.941Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.941Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.941Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.942Z vite:hmr [self-accepts] [2msrc/pages/page37.tsx[22m
+2026-04-19T05:43:24.942Z vite:import-analysis [31m57.81ms[39m [2m[9 imports rewritten] [2msrc/pages/page37.tsx[22m[2m[22m
+2026-04-19T05:43:24.942Z vite:transform [31m219.97ms[39m [2m/src/pages/page37.tsx[22m
+2026-04-19T05:43:24.943Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.943Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.943Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.943Z vite:hmr [self-accepts] [2msrc/pages/page17.tsx[22m
+2026-04-19T05:43:24.944Z vite:import-analysis [31m59.00ms[39m [2m[9 imports rewritten] [2msrc/pages/page17.tsx[22m[2m[22m
+2026-04-19T05:43:24.944Z vite:transform [31m216.78ms[39m [2m/src/pages/page17.tsx[22m
+2026-04-19T05:43:24.944Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.944Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.944Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.945Z vite:hmr [self-accepts] [2msrc/pages/page30.tsx[22m
+2026-04-19T05:43:24.945Z vite:import-analysis [31m60.23ms[39m [2m[9 imports rewritten] [2msrc/pages/page30.tsx[22m[2m[22m
+2026-04-19T05:43:24.945Z vite:transform [31m213.87ms[39m [2m/src/pages/page30.tsx[22m
+2026-04-19T05:43:24.945Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.946Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.946Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.946Z vite:hmr [self-accepts] [2msrc/pages/page24.tsx[22m
+2026-04-19T05:43:24.946Z vite:import-analysis [31m61.57ms[39m [2m[9 imports rewritten] [2msrc/pages/page24.tsx[22m[2m[22m
+2026-04-19T05:43:24.947Z vite:transform [31m210.53ms[39m [2m/src/pages/page24.tsx[22m
+2026-04-19T05:43:24.947Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.947Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.947Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.948Z vite:hmr [self-accepts] [2msrc/pages/page44.tsx[22m
+2026-04-19T05:43:24.948Z vite:import-analysis [31m62.89ms[39m [2m[9 imports rewritten] [2msrc/pages/page44.tsx[22m[2m[22m
+2026-04-19T05:43:24.948Z vite:transform [31m207.08ms[39m [2m/src/pages/page44.tsx[22m
+2026-04-19T05:43:24.949Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.949Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.949Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.949Z vite:hmr [self-accepts] [2msrc/pages/page49.tsx[22m
+2026-04-19T05:43:24.950Z vite:import-analysis [31m64.30ms[39m [2m[9 imports rewritten] [2msrc/pages/page49.tsx[22m[2m[22m
+2026-04-19T05:43:24.951Z vite:transform [31m204.86ms[39m [2m/src/pages/page49.tsx[22m
+2026-04-19T05:43:24.951Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.951Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.952Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.952Z vite:hmr [self-accepts] [2msrc/pages/page14.tsx[22m
+2026-04-19T05:43:24.952Z vite:import-analysis [31m66.52ms[39m [2m[9 imports rewritten] [2msrc/pages/page14.tsx[22m[2m[22m
+2026-04-19T05:43:24.952Z vite:transform [31m201.82ms[39m [2m/src/pages/page14.tsx[22m
+2026-04-19T05:43:24.953Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.953Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.953Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.953Z vite:hmr [self-accepts] [2msrc/pages/page50.tsx[22m
+2026-04-19T05:43:24.953Z vite:import-analysis [31m67.71ms[39m [2m[9 imports rewritten] [2msrc/pages/page50.tsx[22m[2m[22m
+2026-04-19T05:43:24.954Z vite:transform [31m198.48ms[39m [2m/src/pages/page50.tsx[22m
+2026-04-19T05:43:24.954Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.954Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.954Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.955Z vite:hmr [self-accepts] [2msrc/pages/page47.tsx[22m
+2026-04-19T05:43:24.955Z vite:import-analysis [31m68.87ms[39m [2m[9 imports rewritten] [2msrc/pages/page47.tsx[22m[2m[22m
+2026-04-19T05:43:24.955Z vite:transform [31m196.12ms[39m [2m/src/pages/page47.tsx[22m
+2026-04-19T05:43:24.956Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.956Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.956Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.957Z vite:hmr [self-accepts] [2msrc/pages/page26.tsx[22m
+2026-04-19T05:43:24.957Z vite:import-analysis [31m70.06ms[39m [2m[9 imports rewritten] [2msrc/pages/page26.tsx[22m[2m[22m
+2026-04-19T05:43:24.957Z vite:transform [31m194.55ms[39m [2m/src/pages/page26.tsx[22m
+2026-04-19T05:43:24.957Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.957Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.957Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.958Z vite:hmr [self-accepts] [2msrc/pages/page38.tsx[22m
+2026-04-19T05:43:24.958Z vite:import-analysis [31m71.07ms[39m [2m[9 imports rewritten] [2msrc/pages/page38.tsx[22m[2m[22m
+2026-04-19T05:43:24.958Z vite:transform [31m192.86ms[39m [2m/src/pages/page38.tsx[22m
+2026-04-19T05:43:24.959Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.959Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.959Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.960Z vite:hmr [self-accepts] [2msrc/pages/page45.tsx[22m
+2026-04-19T05:43:24.960Z vite:import-analysis [31m72.32ms[39m [2m[9 imports rewritten] [2msrc/pages/page45.tsx[22m[2m[22m
+2026-04-19T05:43:24.960Z vite:transform [31m190.10ms[39m [2m/src/pages/page45.tsx[22m
+2026-04-19T05:43:24.960Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.960Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.960Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.961Z vite:hmr [self-accepts] [2msrc/pages/page13.tsx[22m
+2026-04-19T05:43:24.961Z vite:import-analysis [31m73.45ms[39m [2m[9 imports rewritten] [2msrc/pages/page13.tsx[22m[2m[22m
+2026-04-19T05:43:24.961Z vite:transform [31m188.19ms[39m [2m/src/pages/page13.tsx[22m
+2026-04-19T05:43:24.961Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.962Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.962Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.962Z vite:hmr [self-accepts] [2msrc/pages/page41.tsx[22m
+2026-04-19T05:43:24.962Z vite:import-analysis [31m73.98ms[39m [2m[9 imports rewritten] [2msrc/pages/page41.tsx[22m[2m[22m
+2026-04-19T05:43:24.963Z vite:transform [31m186.17ms[39m [2m/src/pages/page41.tsx[22m
+2026-04-19T05:43:24.963Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.963Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.963Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.964Z vite:hmr [self-accepts] [2msrc/pages/page48.tsx[22m
+2026-04-19T05:43:24.964Z vite:import-analysis [31m75.49ms[39m [2m[9 imports rewritten] [2msrc/pages/page48.tsx[22m[2m[22m
+2026-04-19T05:43:24.964Z vite:transform [31m183.42ms[39m [2m/src/pages/page48.tsx[22m
+2026-04-19T05:43:24.965Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.965Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.965Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.965Z vite:hmr [self-accepts] [2msrc/pages/page42.tsx[22m
+2026-04-19T05:43:24.967Z vite:import-analysis [31m77.65ms[39m [2m[9 imports rewritten] [2msrc/pages/page42.tsx[22m[2m[22m
+2026-04-19T05:43:24.967Z vite:transform [31m180.39ms[39m [2m/src/pages/page42.tsx[22m
+2026-04-19T05:43:24.967Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.967Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.968Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.968Z vite:hmr [self-accepts] [2msrc/pages/page29.tsx[22m
+2026-04-19T05:43:24.968Z vite:import-analysis [31m79.22ms[39m [2m[9 imports rewritten] [2msrc/pages/page29.tsx[22m[2m[22m
+2026-04-19T05:43:24.969Z vite:transform [31m166.30ms[39m [2m/src/pages/page29.tsx[22m
+2026-04-19T05:43:24.969Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.969Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.969Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.970Z vite:hmr [self-accepts] [2msrc/pages/page39.tsx[22m
+2026-04-19T05:43:24.970Z vite:import-analysis [31m80.55ms[39m [2m[9 imports rewritten] [2msrc/pages/page39.tsx[22m[2m[22m
+2026-04-19T05:43:24.970Z vite:transform [31m164.40ms[39m [2m/src/pages/page39.tsx[22m
+2026-04-19T05:43:24.970Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.971Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.971Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.971Z vite:hmr [self-accepts] [2msrc/pages/page40.tsx[22m
+2026-04-19T05:43:24.971Z vite:import-analysis [31m81.65ms[39m [2m[9 imports rewritten] [2msrc/pages/page40.tsx[22m[2m[22m
+2026-04-19T05:43:24.972Z vite:transform [31m162.98ms[39m [2m/src/pages/page40.tsx[22m
+2026-04-19T05:43:24.972Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.972Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.972Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.973Z vite:hmr [self-accepts] [2msrc/pages/page46.tsx[22m
+2026-04-19T05:43:24.973Z vite:import-analysis [31m82.86ms[39m [2m[9 imports rewritten] [2msrc/pages/page46.tsx[22m[2m[22m
+2026-04-19T05:43:24.974Z vite:transform [31m161.05ms[39m [2m/src/pages/page46.tsx[22m
+2026-04-19T05:43:24.974Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.974Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.974Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.975Z vite:hmr [self-accepts] [2msrc/pages/page33.tsx[22m
+2026-04-19T05:43:24.975Z vite:import-analysis [31m85.10ms[39m [2m[9 imports rewritten] [2msrc/pages/page33.tsx[22m[2m[22m
+2026-04-19T05:43:24.976Z vite:transform [31m158.46ms[39m [2m/src/pages/page33.tsx[22m
+2026-04-19T05:43:24.976Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.976Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.976Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.977Z vite:hmr [self-accepts] [2msrc/pages/page43.tsx[22m
+2026-04-19T05:43:24.977Z vite:import-analysis [31m86.41ms[39m [2m[9 imports rewritten] [2msrc/pages/page43.tsx[22m[2m[22m
+2026-04-19T05:43:24.987Z vite:transform [31m166.37ms[39m [2m/src/pages/page43.tsx[22m
+2026-04-19T05:43:24.987Z vite:cache [memory] [2m/@react-refresh[22m
+2026-04-19T05:43:24.987Z vite:import-analysis /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687 needs interop
+2026-04-19T05:43:24.987Z vite:cache [memory] [2m/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6a4f0687[22m
+2026-04-19T05:43:24.988Z vite:hmr [self-accepts] [2msrc/pages/page34.tsx[22m
+2026-04-19T05:43:24.988Z vite:import-analysis [31m97.28ms[39m [2m[9 imports rewritten] [2msrc/pages/page34.tsx[22m[2m[22m
+2026-04-19T05:43:24.988Z vite:transform [31m164.92ms[39m [2m/src/pages/page34.tsx[22m
+2026-04-19T05:43:24.988Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/date-fns.js[39m
+2026-04-19T05:43:24.988Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/class-variance-authority.js[39m
+2026-04-19T05:43:24.989Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/clsx.js[39m
+2026-04-19T05:43:24.989Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/tailwind-merge.js[39m
+2026-04-19T05:43:24.989Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/recharts.js[39m
+2026-04-19T05:43:24.989Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/lucide-react.js[39m
+2026-04-19T05:43:24.989Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react-json-view-lite.js[39m
+2026-04-19T05:43:24.990Z vite:load [31m97.73ms[39m [plugin] [2m/node_modules/.vite/deps/class-variance-authority.js?v=6a4f0687[22m
+2026-04-19T05:43:24.990Z vite:load [31m98.81ms[39m [plugin] [2m/node_modules/.vite/deps/date-fns.js?v=6a4f0687[22m
+2026-04-19T05:43:24.991Z vite:load [31m98.11ms[39m [plugin] [2m/node_modules/.vite/deps/clsx.js?v=6a4f0687[22m
+2026-04-19T05:43:24.992Z vite:load [31m98.81ms[39m [plugin] [2m/node_modules/.vite/deps/tailwind-merge.js?v=6a4f0687[22m
+2026-04-19T05:43:24.993Z vite:load [31m99.17ms[39m [plugin] [2m/node_modules/.vite/deps/react-json-view-lite.js?v=6a4f0687[22m
+2026-04-19T05:43:24.995Z vite:import-analysis [32m0.03ms[39m [2m[no imports] [2mnode_modules/.vite/deps/clsx.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.995Z vite:transform [32m4.10ms[39m[2m [skipped] [2m/node_modules/.vite/deps/clsx.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.995Z vite:resolve [32m1.31ms[39m [36m./clsx.js[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/clsx.js?v=6a4f0687[22m
+2026-04-19T05:43:24.995Z vite:cache [memory] [2m/node_modules/.vite/deps/clsx.js?v=6a4f0687[22m
+2026-04-19T05:43:24.995Z vite:import-analysis [32m1.64ms[39m [2m[1 imports rewritten] [2mnode_modules/.vite/deps/class-variance-authority.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.995Z vite:transform [32m5.41ms[39m [2m/node_modules/.vite/deps/class-variance-authority.js?v=6a4f0687[22m
+2026-04-19T05:43:24.996Z vite:import-analysis [32m0.40ms[39m [2m[no imports] [2mnode_modules/.vite/deps/tailwind-merge.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.997Z vite:transform [32m4.94ms[39m[2m [skipped] [2m/node_modules/.vite/deps/tailwind-merge.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.997Z vite:resolve [32m2.04ms[39m [36m./date-fns-BXFvIqga.js[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/date-fns-BXFvIqga.js?v=6a4f0687[22m
+2026-04-19T05:43:24.997Z vite:import-analysis [32m2.75ms[39m [2m[1 imports rewritten] [2mnode_modules/.vite/deps/date-fns.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:24.998Z vite:transform [32m7.27ms[39m [2m/node_modules/.vite/deps/date-fns.js?v=6a4f0687[22m
+2026-04-19T05:43:24.998Z vite:load [31m104.67ms[39m [plugin] [2m/node_modules/.vite/deps/lucide-react.js?v=6a4f0687[22m
+2026-04-19T05:43:25.000Z vite:load [31m107.47ms[39m [plugin] [2m/node_modules/.vite/deps/recharts.js?v=6a4f0687[22m
+2026-04-19T05:43:25.005Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/date-fns-BXFvIqga.js[39m
+2026-04-19T05:43:25.017Z vite:cache [memory] [2m/node_modules/.vite/deps/react-DOFghJpM.js?v=6a4f0687[22m
+2026-04-19T05:43:25.017Z vite:import-analysis [32m6.29ms[39m [2m[1 imports rewritten] [2mnode_modules/.vite/deps/react-json-view-lite.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:25.017Z vite:transform [33m24.47ms[39m [2m/node_modules/.vite/deps/react-json-view-lite.js?v=6a4f0687[22m
+2026-04-19T05:43:25.053Z vite:load [31m55.64ms[39m [plugin] [2m/node_modules/.vite/deps/date-fns-BXFvIqga.js?v=6a4f0687[22m
+2026-04-19T05:43:25.056Z vite:cache [memory] [2m/node_modules/.vite/deps/react-DOFghJpM.js?v=6a4f0687[22m
+2026-04-19T05:43:25.056Z vite:import-analysis [33m30.08ms[39m [2m[1 imports rewritten] [2mnode_modules/.vite/deps/lucide-react.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:25.056Z vite:transform [31m58.22ms[39m [2m/node_modules/.vite/deps/lucide-react.js?v=6a4f0687[22m
+2026-04-19T05:43:25.059Z vite:cache [memory] [2m/node_modules/.vite/deps/react-DOFghJpM.js?v=6a4f0687[22m
+2026-04-19T05:43:25.059Z vite:resolve [32m6.36ms[39m [36m./react-is-BEtSa9CA.js[39m -> [2mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react-is-BEtSa9CA.js?v=6a4f0687[22m
+2026-04-19T05:43:25.060Z vite:cache [memory] [2m/node_modules/.vite/deps/clsx.js?v=6a4f0687[22m
+2026-04-19T05:43:25.060Z vite:import-analysis [33m22.40ms[39m [2m[3 imports rewritten] [2mnode_modules/.vite/deps/recharts.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:25.060Z vite:transform [31m59.31ms[39m [2m/node_modules/.vite/deps/recharts.js?v=6a4f0687[22m
+2026-04-19T05:43:25.067Z vite:optimize-deps load [36mC:/Users/maxshmi/AppData/Local/Temp/vite-slow-repro/node_modules/.vite/deps/react-is-BEtSa9CA.js[39m
+2026-04-19T05:43:25.075Z vite:import-analysis [32m2.23ms[39m [2m[no imports] [2mnode_modules/.vite/deps/date-fns-BXFvIqga.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:25.075Z vite:transform [33m22.18ms[39m[2m [skipped] [2m/node_modules/.vite/deps/date-fns-BXFvIqga.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:25.079Z vite:load [33m19.10ms[39m [plugin] [2m/node_modules/.vite/deps/react-is-BEtSa9CA.js?v=6a4f0687[22m
+2026-04-19T05:43:25.080Z vite:cache [memory] [2m/node_modules/.vite/deps/react-DOFghJpM.js?v=6a4f0687[22m
+2026-04-19T05:43:25.080Z vite:import-analysis [32m0.53ms[39m [2m[1 imports rewritten] [2mnode_modules/.vite/deps/react-is-BEtSa9CA.js?v=6a4f0687[22m[2m[22m
+2026-04-19T05:43:25.080Z vite:transform [32m1.23ms[39m [2m/node_modules/.vite/deps/react-is-BEtSa9CA.js?v=6a4f0687[22m
